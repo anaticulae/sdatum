@@ -14,6 +14,6 @@ from sdata.check import isinstitution
 from sdata.check import islast
 from sdata.check import isname
 
-__version__ = '0.1.0'
+__version__ = '0.1.1'
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))

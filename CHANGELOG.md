@@ -2,6 +2,12 @@
 
 Every noteable change is logged here.
 
+## v0.1.1
+
+### Fix
+
+* add missing resource delivery flag (7187dbf9ca4b)
+
 ## v0.1.0
 
 ### Feature
