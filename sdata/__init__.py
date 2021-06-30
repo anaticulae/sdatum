@@ -6,7 +6,13 @@
 # use or distribution is an offensive act against international law and may
 # be prosecuted under federal law. Its content is company confidential.
 #==============================================================================
+
 import os
+
+from sdata.check import isfirst
+from sdata.check import isinstitution
+from sdata.check import islast
+from sdata.check import isname
 
 __version__ = '0.0.0'
 
