@@ -58,6 +58,17 @@ def isinstitution(name: str) -> bool:
     return normalize(name) in UNI or normalize(name, umlaute=True) in UNI
 
 
+def iscity(name: str) -> bool:
+    """\
+    >>> iscity('Berlin')
+    True
+    """
+    global CITY  # pylint:disable=global-statement
+    if not CITY:
+        CITY = load_dict('city')
+    return normalize(name) in CITY or normalize(name, umlaute=True) in CITY
+
+
 def normalize(name: str, umlaute: bool = False) -> str:
     name = name.upper()
     if umlaute:
@@ -77,3 +88,4 @@ def load_dict(name: str) -> set:
 FIRST = None
 LAST = None
 UNI = None
+CITY = None

@@ -9,6 +9,7 @@
 
 import os
 
+from sdata.check import iscity
 from sdata.check import isfirst
 from sdata.check import isinstitution
 from sdata.check import islast
