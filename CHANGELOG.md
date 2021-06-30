@@ -2,6 +2,17 @@
 
 Every noteable change is logged here.
 
+## v0.2.0
+
+### Feature
+
+* add list of publisher (3c53882dfafc)
+* add city list (431d2f2bfb4a)
+
+### Fix
+
+* normalize white spaces (ecf2b2cfcdb9)
+
 ## v0.1.1
 
 ### Fix
