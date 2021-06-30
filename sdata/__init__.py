@@ -14,6 +14,7 @@ from sdata.check import isfirst
 from sdata.check import isinstitution
 from sdata.check import islast
 from sdata.check import isname
+from sdata.check import ispublisher
 
 __version__ = '0.1.1'
 

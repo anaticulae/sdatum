@@ -11,3 +11,4 @@ include sdata/city.dict
 include sdata/firstname.dict
 include sdata/institutions.dict
 include sdata/lastname.dict
+include sdata/publisher.dict

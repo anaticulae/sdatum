@@ -69,6 +69,17 @@ def iscity(name: str) -> bool:
     return normalize(name) in CITY or normalize(name, umlaute=True) in CITY
 
 
+def ispublisher(name: str) -> bool:
+    """\
+    >>> ispublisher('BRILL ACADEMIC PUBLISHERS')
+    True
+    """
+    global PUB  # pylint:disable=global-statement
+    if not PUB:
+        PUB = load_dict('publisher')
+    return normalize(name) in PUB or normalize(name, umlaute=True) in PUB
+
+
 def normalize(name: str, umlaute: bool = False) -> str:
     name = name.upper()
     if umlaute:
@@ -89,3 +100,4 @@ FIRST = None
 LAST = None
 UNI = None
 CITY = None
+PUB = None
