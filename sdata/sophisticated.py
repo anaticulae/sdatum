@@ -29,9 +29,10 @@ def rate_name_first(name: str) -> float:
     if sdata.isname(name) or sdata.isfirst(name):
         return 1.0
     nmax = 10
+    possibilities = sdata.check.grouped('firstname', len(name))
     matched = difflib.get_close_matches(
         name,
-        sdata.check.glob('firstname'),
+        possibilities=possibilities,
         n=nmax,
         cutoff=0.85,
     )

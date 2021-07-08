@@ -7,6 +7,7 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
+import collections
 import os
 
 import utila
@@ -78,6 +79,19 @@ def glob(varname: str) -> dict:
     return value
 
 
+def grouped(varname: str, length: int) -> dict:
+    globs = globals()
+    groupname = f'{varname}_GROUPED'.upper()
+    try:
+        value = globs[groupname]
+    except KeyError:
+        value = glob(varname)
+        value: dict = groupby_length(value)
+        globs[groupname] = value
+    result = value[length]
+    return result
+
+
 def normalize(name: str, umlaute: bool = False) -> str:
     name = name.upper()
     if umlaute:
@@ -92,3 +106,14 @@ def load_dict(name: str) -> set:
     loaded = utila.file_read(path)
     data = set(loaded.splitlines())
     return data
+
+
+def groupby_length(data: set) -> dict:
+    collected = collections.defaultdict(set)
+    for item in data:
+        counted = len(item)
+        collected[counted - 1].add(item)
+        collected[counted].add(item)
+        collected[counted + 1].add(item)
+    result = dict(collected)
+    return result
