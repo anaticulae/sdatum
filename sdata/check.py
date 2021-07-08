@@ -28,11 +28,7 @@ def isfirst(name: str) -> bool:
     >>> isfirst('Konrad')
     True
     """
-    name = normalize(name)
-    global FIRST  # pylint:disable=global-statement
-    if not FIRST:
-        FIRST = load_dict('firstname')
-    return normalize(name) in FIRST or normalize(name, umlaute=True) in FIRST
+    return inglobal(name, 'firstname')
 
 
 def islast(name: str) -> bool:
@@ -40,11 +36,7 @@ def islast(name: str) -> bool:
     >>> islast('Hudson')
     True
     """
-    name = normalize(name)
-    global LAST  # pylint:disable=global-statement
-    if not LAST:
-        LAST = load_dict('lastname')
-    return normalize(name) in LAST or normalize(name, umlaute=True) in LAST
+    return inglobal(name, 'lastname')
 
 
 def isinstitution(name: str) -> bool:
@@ -52,10 +44,7 @@ def isinstitution(name: str) -> bool:
     >>> isinstitution('Technische Universität Berlin')
     True
     """
-    global UNI  # pylint:disable=global-statement
-    if not UNI:
-        UNI = load_dict('institutions')
-    return normalize(name) in UNI or normalize(name, umlaute=True) in UNI
+    return inglobal(name, 'institutions')
 
 
 def iscity(name: str) -> bool:
@@ -63,10 +52,7 @@ def iscity(name: str) -> bool:
     >>> iscity('Berlin')
     True
     """
-    global CITY  # pylint:disable=global-statement
-    if not CITY:
-        CITY = load_dict('city')
-    return normalize(name) in CITY or normalize(name, umlaute=True) in CITY
+    return inglobal(name, 'city')
 
 
 def ispublisher(name: str) -> bool:
@@ -74,10 +60,22 @@ def ispublisher(name: str) -> bool:
     >>> ispublisher('BRILL ACADEMIC PUBLISHERS')
     True
     """
-    global PUB  # pylint:disable=global-statement
-    if not PUB:
-        PUB = load_dict('publisher')
-    return normalize(name) in PUB or normalize(name, umlaute=True) in PUB
+    return inglobal(name, 'publisher')
+
+
+def inglobal(item: str, varname: str) -> bool:
+    value = glob(varname)
+    return normalize(item) in value or normalize(item, umlaute=True) in value
+
+
+def glob(varname: str) -> dict:
+    globs = globals()
+    try:
+        value = globs[varname.upper()]
+    except KeyError:
+        value = load_dict(varname.lower())
+        globs[varname.upper()] = value
+    return value
 
 
 def normalize(name: str, umlaute: bool = False) -> str:
@@ -94,10 +92,3 @@ def load_dict(name: str) -> set:
     loaded = utila.file_read(path)
     data = set(loaded.splitlines())
     return data
-
-
-FIRST = None
-LAST = None
-UNI = None
-CITY = None
-PUB = None

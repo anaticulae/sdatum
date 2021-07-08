@@ -16,7 +16,7 @@ import sdata.check
 
 
 def rate_name_first(name: str) -> float:
-    """
+    """\
     >>> rate_name_first('D’Andrea')
     1.0
     >>> rate_name_first('KonRad')
@@ -31,7 +31,7 @@ def rate_name_first(name: str) -> float:
     nmax = 10
     matched = difflib.get_close_matches(
         name,
-        sdata.check.FIRST,
+        sdata.check.glob('firstname'),
         n=nmax,
         cutoff=0.85,
     )
