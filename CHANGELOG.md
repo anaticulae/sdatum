@@ -2,6 +2,12 @@
 
 Every noteable change is logged here.
 
+## v0.3.1
+
+### Fix
+
+* remove nonsense names (3e0d14e3222f)
+
 ## v0.3.0
 
 ### Feature
