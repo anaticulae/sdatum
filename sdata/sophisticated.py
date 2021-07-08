@@ -27,7 +27,31 @@ def rate_name(name: str) -> float:
     return rateme(name, varnames=('firstname', 'lastname'), nmax=4)
 
 
-def rateme(value: str, varnames: str, nmax: int = 1):
+def rate_institution(name: str) -> float:
+    """\
+    >>> rate_institution('Technische Universitat Berlin')
+    1.0
+    """
+    return rateme(name, varnames='institution')
+
+
+def rate_publisher(name: str) -> float:
+    """\
+    >>> rate_publisher('BRILL ACADEMIC')
+    1.0
+    """
+    return rateme(name, varnames='publisher', cutoff=0.65)
+
+
+def rate_city(name: str) -> float:
+    """\
+    >>> rate_city('Washington')
+    1.0
+    """
+    return rateme(name, varnames='city')
+
+
+def rateme(value: str, varnames: str, nmax: int = 1, cutoff: float = 0.85):
     value = sdata.check.normalize(value)
     value = value.replace('’', '')
     # fast match first
@@ -50,7 +74,7 @@ def rateme(value: str, varnames: str, nmax: int = 1):
         value,
         possibilities=possibilities,
         n=nmax,
-        cutoff=0.85,
+        cutoff=cutoff,
     )
     rate = len(matched) / nmax
     rate = utila.roundme(rate)
