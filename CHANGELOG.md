@@ -2,6 +2,18 @@
 
 Every noteable change is logged here.
 
+## v0.3.0
+
+### Feature
+
+* add more rating function (59aafda03b47)
+* group data by length to reduce runtime (21c87fcaf0cd)
+* add sophisticated name rating (0b1e79088188)
+
+### Fix
+
+* sort and make unique (a4ee7ad537a2)
+
 ## v0.2.0
 
 ### Feature
