@@ -15,7 +15,8 @@ from sdata.check import isinstitution
 from sdata.check import islastname
 from sdata.check import isname
 from sdata.check import ispublisher
-from sdata.sophisticated import rate_name_first
+from sdata.sophisticated import rate_institution
+from sdata.sophisticated import rate_name
 
 __version__ = '0.2.0'
 

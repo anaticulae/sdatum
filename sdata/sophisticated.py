@@ -15,23 +15,39 @@ import sdata
 import sdata.check
 
 
-def rate_name_first(name: str) -> float:
+def rate_name(name: str) -> float:
     """\
-    >>> rate_name_first('D’Andrea')
+    >>> rate_name('D’Andrea')
     1.0
-    >>> rate_name_first('KonRad')
-    1.0
-    >>> rate_name_first('Klosterfelde')
+    >>> rate_name('Klosterfelde')
     0.0
+    >>> rate_name('KonRad')
+    1.0
     """
-    name = sdata.check.normalize(name)
-    name = name.replace('’', '')
-    if sdata.isname(name) or sdata.isfirstname(name):
+    return rateme(name, varnames=('firstname', 'lastname'), nmax=4)
+
+
+def rateme(value: str, varnames: str, nmax: int = 1):
+    value = sdata.check.normalize(value)
+    value = value.replace('’', '')
+    # fast match first
+    for varname in [varnames] if isinstance(varnames, str) else varnames:
+        method = getattr(sdata, f'is{varname}')
+        rate = method(value)
+        if not rate:
+            continue
         return 1.0
-    nmax = 10
-    possibilities = sdata.check.grouped('firstname', len(name))
+    if not isinstance(varnames, str):
+        for varname in varnames:
+            rate = rateme(value, varname)
+            if not rate:
+                continue
+            rate = utila.roundme(rate)
+            return rate
+        return 0.0
+    possibilities = sdata.check.grouped(varnames, len(value))
     matched = difflib.get_close_matches(
-        name,
+        value,
         possibilities=possibilities,
         n=nmax,
         cutoff=0.85,
