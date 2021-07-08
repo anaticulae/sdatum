@@ -10,9 +10,9 @@
 import os
 
 from sdata.check import iscity
-from sdata.check import isfirst
+from sdata.check import isfirstname
 from sdata.check import isinstitution
-from sdata.check import islast
+from sdata.check import islastname
 from sdata.check import isname
 from sdata.check import ispublisher
 from sdata.sophisticated import rate_name_first

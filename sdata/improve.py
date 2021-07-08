@@ -14,7 +14,7 @@ import utila
 
 import sdata
 
-SDATA = os.path.join(sdata.ROOT, 'sdata')
+SDATA = os.path.join(sdata.ROOT, 'sdata/dicts')
 FIRSTNAME = os.path.join(SDATA, 'firstname.dict')
 LASTNAME = os.path.join(SDATA, 'lastname.dict')
 

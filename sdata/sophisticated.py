@@ -26,7 +26,7 @@ def rate_name_first(name: str) -> float:
     """
     name = sdata.check.normalize(name)
     name = name.replace('’', '')
-    if sdata.isname(name) or sdata.isfirst(name):
+    if sdata.isname(name) or sdata.isfirstname(name):
         return 1.0
     nmax = 10
     possibilities = sdata.check.grouped('firstname', len(name))

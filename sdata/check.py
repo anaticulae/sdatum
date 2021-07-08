@@ -21,20 +21,20 @@ def isname(name: str) -> bool:
     True
     """
     names = name.split()
-    return any(isfirst(name) or islast(name) for name in names)
+    return any(isfirstname(name) or islastname(name) for name in names)
 
 
-def isfirst(name: str) -> bool:
+def isfirstname(name: str) -> bool:
     """\
-    >>> isfirst('Konrad')
+    >>> isfirstname('Konrad')
     True
     """
     return inglobal(name, 'firstname')
 
 
-def islast(name: str) -> bool:
+def islastname(name: str) -> bool:
     """\
-    >>> islast('Hudson')
+    >>> islastname('Hudson')
     True
     """
     return inglobal(name, 'lastname')
@@ -45,7 +45,7 @@ def isinstitution(name: str) -> bool:
     >>> isinstitution('Technische Universität Berlin')
     True
     """
-    return inglobal(name, 'institutions')
+    return inglobal(name, 'institution')
 
 
 def iscity(name: str) -> bool:
@@ -102,7 +102,7 @@ def normalize(name: str, umlaute: bool = False) -> str:
 
 
 def load_dict(name: str) -> set:
-    path = os.path.join(sdata.ROOT, f'sdata/{name}.dict')
+    path = os.path.join(sdata.ROOT, f'sdata/dicts/{name}.dict')
     loaded = utila.file_read(path)
     data = set(loaded.splitlines())
     return data
