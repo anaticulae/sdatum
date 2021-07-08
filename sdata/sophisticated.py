@@ -8,13 +8,17 @@
 # =============================================================================
 
 import difflib
+import functools
 
 import utila
 
 import sdata
 import sdata.check
 
+MAXSIZE = 1024 * 1024
 
+
+@functools.lru_cache(maxsize=MAXSIZE)
 def rate_name(name: str) -> float:
     """\
     >>> rate_name('D’Andrea')
@@ -27,6 +31,7 @@ def rate_name(name: str) -> float:
     return rateme(name, varnames=('firstname', 'lastname'), nmax=4)
 
 
+@functools.lru_cache(maxsize=MAXSIZE)
 def rate_institution(name: str) -> float:
     """\
     >>> rate_institution('Technische Universitat Berlin')
@@ -35,6 +40,7 @@ def rate_institution(name: str) -> float:
     return rateme(name, varnames='institution')
 
 
+@functools.lru_cache(maxsize=MAXSIZE)
 def rate_publisher(name: str) -> float:
     """\
     >>> rate_publisher('BRILL ACADEMIC')
@@ -43,6 +49,7 @@ def rate_publisher(name: str) -> float:
     return rateme(name, varnames='publisher', cutoff=0.65)
 
 
+@functools.lru_cache(maxsize=MAXSIZE)
 def rate_city(name: str) -> float:
     """\
     >>> rate_city('Washington')

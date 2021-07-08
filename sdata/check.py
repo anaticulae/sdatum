@@ -8,13 +8,17 @@
 # =============================================================================
 
 import collections
+import functools
 import os
 
 import utila
 
 import sdata
 
+MAXSIZE = 1024 * 1024
 
+
+@functools.lru_cache(maxsize=MAXSIZE)
 def isname(name: str) -> bool:
     """\
     >>> isname('Thomas Müller')
@@ -24,6 +28,7 @@ def isname(name: str) -> bool:
     return any(isfirstname(name) or islastname(name) for name in names)
 
 
+@functools.lru_cache(maxsize=MAXSIZE)
 def isfirstname(name: str) -> bool:
     """\
     >>> isfirstname('Konrad')
@@ -32,6 +37,7 @@ def isfirstname(name: str) -> bool:
     return inglobal(name, 'firstname')
 
 
+@functools.lru_cache(maxsize=MAXSIZE)
 def islastname(name: str) -> bool:
     """\
     >>> islastname('Hudson')
@@ -40,6 +46,7 @@ def islastname(name: str) -> bool:
     return inglobal(name, 'lastname')
 
 
+@functools.lru_cache(maxsize=MAXSIZE)
 def isinstitution(name: str) -> bool:
     """\
     >>> isinstitution('Technische Universität Berlin')
@@ -48,6 +55,7 @@ def isinstitution(name: str) -> bool:
     return inglobal(name, 'institution')
 
 
+@functools.lru_cache(maxsize=MAXSIZE)
 def iscity(name: str) -> bool:
     """\
     >>> iscity('Berlin')
@@ -56,6 +64,7 @@ def iscity(name: str) -> bool:
     return inglobal(name, 'city')
 
 
+@functools.lru_cache(maxsize=MAXSIZE)
 def ispublisher(name: str) -> bool:
     """\
     >>> ispublisher('BRILL ACADEMIC PUBLISHERS')
