@@ -97,7 +97,11 @@ def grouped(varname: str, length: int) -> dict:
         value = glob(varname)
         value: dict = groupby_length(value)
         globs[groupname] = value
-    result = value[length]
+    try:
+        result = value[length]
+    except KeyError:
+        # no matching length in database
+        return {}
     return result
 
 

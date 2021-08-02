@@ -6,6 +6,18 @@
 # use or distribution is an offensive act against international law and may
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
+"""\
+Regression
+==========
+
+Do not fail on very long publisher, cause there is no data of this
+amout of length in database.
+
+>>> rate_publisher('YFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFFII'
+... 'FIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFIFI')
+0.0
+
+"""
 
 import difflib
 import functools
