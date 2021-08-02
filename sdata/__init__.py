@@ -20,6 +20,6 @@ from sdata.sophisticated import rate_institution
 from sdata.sophisticated import rate_name
 from sdata.sophisticated import rate_publisher
 
-__version__ = '0.3.1'
+__version__ = '0.4.0'
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))

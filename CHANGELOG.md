@@ -2,6 +2,17 @@
 
 Every noteable change is logged here.
 
+## v0.4.0
+
+### Feature
+
+* use cache to reduce execution time (8688168266f1)
+
+### Fix
+
+* do not fail on non existing length (8a1d8996c88f)
+* improve name list (6ca4b4f11570)
+
 ## v0.3.1
 
 ### Fix
