@@ -74,47 +74,31 @@ def ispublisher(name: str) -> bool:
 
 
 def inglobal(item: str, varname: str) -> bool:
-    value = glob(varname)
+    value = load_dict(varname)
     return normalize(item) in value or normalize(item, umlaute=True) in value
 
 
-def glob(varname: str) -> dict:
-    globs = globals()
-    try:
-        value = globs[varname.upper()]
-    except KeyError:
-        value = load_dict(varname.lower())
-        globs[varname.upper()] = value
-    return value
-
-
+@functools.lru_cache(maxsize=None)
 def grouped(varname: str, length: int) -> dict:
-    globs = globals()
-    groupname = f'{varname}_GROUPED'.upper()
+    result = groupby(varname)
     try:
-        value = globs[groupname]
-    except KeyError:
-        value = glob(varname)
-        value: dict = groupby_length(value)
-        globs[groupname] = value
-    try:
-        result = value[length]
+        result = result[length]
     except KeyError:
         # no matching length in database
         return {}
     return result
 
 
-def normalize(name: str, umlaute: bool = False) -> str:
-    name = name.upper()
-    if umlaute:
-        name = name.replace('Ä', 'AE')
-        name = name.replace('Ö', 'OE')
-        name = name.replace('Ü', 'UE')
-    return name
+@functools.lru_cache
+def groupby(name: str) -> dict:
+    loaded = load_dict(name)
+    result = groupby_length(loaded)
+    return result
 
 
+@functools.lru_cache
 def load_dict(name: str) -> set:
+    name = name.lower()
     path = os.path.join(sdata.ROOT, f'sdata/dicts/{name}.dict')
     loaded = utila.file_read(path)
     data = set(loaded.splitlines())
@@ -130,3 +114,13 @@ def groupby_length(data: set) -> dict:
         collected[counted + 1].add(item)
     result = dict(collected)
     return result
+
+
+@functools.lru_cache
+def normalize(name: str, umlaute: bool = False) -> str:
+    name = name.upper()
+    if umlaute:
+        name = name.replace('Ä', 'AE')
+        name = name.replace('Ö', 'OE')
+        name = name.replace('Ü', 'UE')
+    return name
