@@ -2,6 +2,12 @@
 
 Every noteable change is logged here.
 
+## v0.4.1
+
+### Feature
+
+* reduces import time (7c464e66d2f9)
+
 ## v0.4.0
 
 ### Feature
