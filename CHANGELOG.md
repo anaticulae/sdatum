@@ -2,6 +2,25 @@
 
 Every noteable change is logged here.
 
+## v0.5.0
+
+### Feature
+
+* normalize input to improve detection (0ae3d6b68330)
+* split name by space (8b1b467da506)
+* split double names (5ebb3b871f2e)
+* normalize white spaces (3ea90bf2ce18)
+
+### Fix
+
+* fix manifest path (126fe9e8414e)
+* cleanup names (4f01ac4a7165)
+* remove invalid first names (77914dc9c66e)
+
+### Documentation
+
+* Happy New Year! (8fba847e58e5)
+
 ## v0.4.1
 
 ### Feature
