@@ -9,6 +9,6 @@
 
 include sdata/dicts/city.dict
 include sdata/dicts/firstname.dict
-include sdata/dicts/institutions.dict
+include sdata/dicts/institution.dict
 include sdata/dicts/lastname.dict
 include sdata/dicts/publisher.dict
