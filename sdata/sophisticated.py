@@ -53,6 +53,10 @@ def rate_institution(name: str) -> float:
     """\
     >>> rate_institution('Technische Universitat Berlin')
     1.0
+    >>> rate_institution(' HUMOBLDT-    NUIVERSITAET ZU BERLIN')
+    1.0
+    >>> rate_institution('RADBOUD UNIVERSITEIT NIJMEGEN')
+    1.0
     """
     return rateme(name, varnames='institution')
 
@@ -77,6 +81,7 @@ def rate_city(name: str) -> float:
 
 def rateme(value: str, varnames: str, nmax: int = 1, cutoff: float = 0.85):
     value = sdata.check.normalize(value, umlaute=True)
+    value = utila.normalize_whitespaces(value)
     value = value.replace('’', '')
     # fast match first
     for varname in [varnames] if isinstance(varnames, str) else varnames:
