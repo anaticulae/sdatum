@@ -58,7 +58,7 @@ def rate_institution(name: str) -> float:
     >>> rate_institution('RADBOUD UNIVERSITEIT NIJMEGEN')
     1.0
     """
-    return rateme(name, varnames='institution')
+    return rateme(name, varnames='institution', cutoff=0.75)
 
 
 @functools.lru_cache(maxsize=MAXSIZE)
