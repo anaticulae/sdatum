@@ -118,7 +118,10 @@ def groupby_length(data: set) -> dict:
 
 @functools.lru_cache
 def normalize(name: str, umlaute: bool = False) -> str:
+    name = utila.normalize_whitespaces(name)
     name = name.upper()
+    name = name.replace('-', ' ')
+    name = name.replace(' ZU ', ' ')
     if umlaute:
         name = name.replace('Ä', 'AE')
         name = name.replace('Ö', 'OE')

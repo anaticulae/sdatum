@@ -71,7 +71,7 @@ def rate_city(name: str) -> float:
 
 
 def rateme(value: str, varnames: str, nmax: int = 1, cutoff: float = 0.85):
-    value = sdata.check.normalize(value)
+    value = sdata.check.normalize(value, umlaute=True)
     value = value.replace('’', '')
     # fast match first
     for varname in [varnames] if isinstance(varnames, str) else varnames:
