@@ -2,6 +2,17 @@
 
 Every noteable change is logged here.
 
+## v0.5.1
+
+### Feature
+
+* reduce failure rate (ff6562b1cdd1)
+* extend list (b9d5f6db1a31)
+
+### Fix
+
+* remove duplication (cbe4bc90e8f4)
+
 ## v0.5.0
 
 ### Feature
