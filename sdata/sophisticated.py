@@ -40,6 +40,11 @@ def rate_name(name: str) -> float:
     >>> rate_name('KonRad')
     1.0
     """
+    if ' ' in name:
+        for item in name.split():
+            if returnvalue := rate_name(item):
+                return returnvalue
+        return 0.0
     return rateme(name, varnames=('firstname', 'lastname'), nmax=4)
 
 
