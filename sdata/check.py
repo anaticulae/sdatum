@@ -24,6 +24,7 @@ def isname(name: str) -> bool:
     >>> isname('Thomas Müller')
     True
     """
+    name = name.replace('-', ' ')
     names = name.split()
     return any(isfirstname(name) or islastname(name) for name in names)
 
