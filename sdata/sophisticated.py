@@ -31,7 +31,7 @@ MAXSIZE = 1024 * 1024
 
 
 @functools.lru_cache(maxsize=MAXSIZE)
-def rate_name(name: str) -> float:
+def rate_name(name: str, length_min=4) -> float:
     """\
     >>> rate_name('D’Andrea')
     1.0
@@ -39,7 +39,12 @@ def rate_name(name: str) -> float:
     0.0
     >>> rate_name('KonRad')
     1.0
+    >>> rate_name('Der')
+    0.0
     """
+    name = name.strip()
+    if len(name) < length_min:
+        return 0.0
     if ' ' in name:
         for item in name.split():
             if returnvalue := rate_name(item):
