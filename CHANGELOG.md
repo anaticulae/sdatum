@@ -2,6 +2,20 @@
 
 Every noteable change is logged here.
 
+## v0.5.2
+
+### Feature
+
+* add name lower limit (b3308bccfe84)
+
+### Fix
+
+* sort and unique (28e473d7f18f)
+
+### Documentation
+
+* adjust modules path (d936182f0666)
+
 ## v0.5.1
 
 ### Feature
