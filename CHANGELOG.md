@@ -2,6 +2,12 @@
 
 Every noteable change is logged here.
 
+## v0.5.3
+
+### Fix
+
+* remove invalid names (d5760f53cc98)
+
 ## v0.5.2
 
 ### Feature
