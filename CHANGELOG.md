@@ -2,6 +2,12 @@
 
 Every noteable change is logged here.
 
+## v0.6.0
+
+### Feature
+
+* add abbreviation dict (f1718a3aef96)
+
 ## v0.5.3
 
 ### Fix
