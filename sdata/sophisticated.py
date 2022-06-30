@@ -41,6 +41,10 @@ def rate_name(name: str, length_min=4) -> float:
     1.0
     >>> rate_name('Der')
     0.0
+    >>> rate_name('Der Die Das')
+    0.0
+    >>> rate_name('Helmut Konrad')
+    1.0
     """
     name = name.strip()
     if len(name) < length_min:
