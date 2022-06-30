@@ -7,6 +7,7 @@
 # be prosecuted under federal law. Its content is company confidential.
 #==============================================================================
 
+include sdata/dicts/abbrev.dict
 include sdata/dicts/city.dict
 include sdata/dicts/firstname.dict
 include sdata/dicts/institution.dict

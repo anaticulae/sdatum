@@ -9,6 +9,7 @@
 
 import os
 
+from sdata.abbreviation import lookup as abbrev
 from sdata.check import iscity
 from sdata.check import isfirstname
 from sdata.check import isinstitution
