@@ -9,6 +9,7 @@
 
 include sdata/dicts/abbrev.dict
 include sdata/dicts/abbrev_ger.dict
+include sdata/dicts/abbrev_more.dict
 include sdata/dicts/city.dict
 include sdata/dicts/firstname.dict
 include sdata/dicts/institution.dict
