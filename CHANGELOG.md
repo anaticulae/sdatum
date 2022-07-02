@@ -2,6 +2,19 @@
 
 Every noteable change is logged here.
 
+## v0.7.0
+
+### Feature
+
+* add german abbrev to abbrev lookup (b1ffb6c35092)
+* add german abbrev dict (8f44ca283825)
+* add English abbrev list (012d6df217bf)
+* extend abbreviation list (f2882e41bcda)
+
+### Fix
+
+* cleanup dictionary (6ee7d1b28d76)
+
 ## v0.6.0
 
 ### Feature
