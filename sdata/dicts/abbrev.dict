@@ -1,9 +1,859 @@
-BEPS                    Base Erosion and Profit Shifting
-ECOFIN                  Rat für Wirtschaft und FiNanzen
-EU                      Europäisch Union
+(P)ALACE                                       (profiling) autonomous Lagrangian circulation explorer
+1D                                             one-dimensional
+20C3M                                          20th Century Climate in Coupled Models
+20CR                                           Twentieth Century Reanalysis
+2D                                             two-dimensional
+3D                                             three-dimensional
+3DVAR                                          three-dimensional variational data assimilation
+3MI                                            Multi-viewing, Multi-channel, Multi-polarization (or -polarisation) Imager
+4DVAR
+ABL                                            atmospheric boundary layer
+ac                                             alternating current
+ACARS                                          Aircraft Communications Addressing and Reporting System
+ACCESS1.0                                      Australian Community Climate and Earth-System Simulator, version 1.0
+ACCESS1.3                                      Australian Community Climate and Earth-System Simulator, version 1.3
+ACOM2                                          Australian Community Ocean Model 2
+AD                                             anno Domini
+ADCP                                           acoustic Doppler current profiler
+AERONET                                        Aerosol Robotic Network
+AFGL                                           Air Force Geophysics Laboratory
+AGCM                                           atmospheric general circulation model
+AGISM                                          Antarctic and Greenland Ice Sheet Model
+AGL                                            above ground level
+AIRS                                           Atmospheric Infrared Sounder
+ALADIN                                         Aire Limitée Adaptation Dynamique Développement International
+ALEXI                                          Atmosphere–Land Exchange Inverse model
+AM                                             amplitude modulation
+AMD                                            angular directional model
+AMIP                                           Atmospheric Model Intercomparison Project
+AMO                                            Atlantic multidecadal oscillation
+AMSR                                           Advanced Microwave Scanning Radiometer
+AMSR-E                                         Advanced Microwave Scanning Radiometer for Earth Observing System (EOS)
+AMSU                                           Advanced Microwave Sounding Unit
+ANOVA                                          analysis of variance
+AOGCM                                          atmosphere–ocean general circulation model
+AOML                                           Atlantic Oceanographic and Meteorological Laboratory
+APDRC                                          Asia–Pacific Data-Research Center
+APEX                                           autonomous profiling explorer
+APHRODITE                                      Asian Precipitation—Highly Resolved Observational Data Integration Towards Evaluation of Water Resources
+AR4                                            Fourth Assessment Report
+ARCSYM                                         Arctic Regional Climate System Model
+ARL                                            Air Resources Laboratory
+ARM                                            Atmospheric Radiation Measurement
+AROME                                          Applications of Research to Operations at Mesoscale
+ARPEGE                                         Action de Recherche Petite Echelle Grande Echelle
+ARPS                                           Advanced Regional Prediction System
+ARW                                            Advanced Research version of WRF (see also WRF-ARW)
+ASCAT                                          Advanced Scatterometer
+ASCE                                           American Society of Civil Engineers
+ASCII                                          American Standard Code for Information Exchange
+ASOS                                           Automated Surface Observing System
+ASTER                                          Advanced Spaceborne Thermal Emission and Reflection Radiometer
+ASTEX                                          Atlantic Stratocumulus Transition Experiment
+ATOVS                                          Advanced TIROS Operational Vertical Sounder
+AVHRR                                          Advanced Very High Resolution Radiometer
+AVISO                                          Archiving, Validation, and Interpretation of Satellite Oceanographic Data
+AWIPS                                          Advanced Weather Interactive Processing System
+AWOS                                           Automated Weather Observing System
+AXBT                                           airborne XBT
+AXCTD                                          airborne expendable CTD
+BAMEX                                          Bow Echo and Mesoscale Convective Vortex Experiment
+BATS                                           Biosphere–Atmosphere Transfer Scheme
+BCC                                            Beijing Climate Center
+BCC_CSM1.1                                     Beijing Climate Center, Climate System Model, version 1.1
+BCC_CSM1.1(m)                                  Beijing Climate Center, Climate System Model, version 1.1 (moderate resolution)
+BCCR-BCM2.0                                    Bjerknes Centre for Climate Research Bergen Climate Model, version 2.0
+BEPS                                           Base Erosion and Profit Shifting
+BMRC                                           Bureau of Meteorology Research Centre
+BMRC BAM3                                      Bureau of Meteorology Research Centre Atmospheric Model, version 3
+BNU-ESM                                        Beijing Normal University–Earth System Model
+BOBMEX                                         Bay of Bengal Monsoon Experiment
+BOEM                                           Bureau of Ocean Energy Management
+BoM                                            Bureau of Meteorology (Australia)
+BOMEX                                          Barbados Oceanographic and Meteorological Experiment
+BOREAS                                         Boreal Ecosystem–Atmosphere Study
+BP                                             before present
+BSRN                                           Baseline Surface Radiation Network
+BT                                             (XBT) bathythermograph (expendable)
+BUFR                                           Binary Universal Form for Representation of Meteorological Data
+C-MAN                                          Coastal-Marine Automated Network
+CALIOP                                         Cloud–Aerosol Lidar with Orthogonal Polarization
+CALIPSO                                        Cloud–Aerosol Lidar and Infrared Pathfinder Satellite Observations
+CAM3.0                                         Community Atmosphere Model, version 3.0
+CanAM4 (or AGCM4)                              Fourth Generation Canadian Atmospheric General Circulation Model
+CanCM4 (or CGCM4)                              Fourth Generation Canadian Coupled Global Climate Model
+CanESM2                                        Second Generation Canadian Earth System Model
+CAPE                                           convective available potential energy
+CAPPI                                          constant-altitude plan position indicator
+CAPS                                           Cloud, Aerosol, Precipitation Spectrometer
+CART                                           Cloud and Radiation Testbed
+CAS                                            Cloud and Aerosol Spectrometer
+CASES-99                                       1999 Cooperative Atmosphere–Surface Exchange Study
+CAT                                            clear-air turbulence
+CAWCR                                          Centre for Australian Weather and Climate Research
+CBL                                            convective boundary layer
+CBLAST                                         Coupled Boundary Layers Air–Sea Transfer
+CCCma                                          Canadian Centre for Climate Modelling and Analysis
+CCM                                            Community Climate Model (NCAR) [or Chemistry–Climate Model (NASA GISS)]; should be specified
+CCN                                            cloud condensation nuclei
+CCSM2                                          Community Climate System Model, version 2
+CCSM3                                          Community Climate System Model, version 3
+CCSM4                                          Community Climate System Model, version 4
+CCSR                                           Center for Climate System Research
+CD-ROM                                         compact disc read-only memory
+CDAAC                                          COSMIC Data Analysis and Archive Center
+CDAS                                           Climate Data Assimilation System
+CDF                                            cumulative distribution function
+CDR                                            PERSIANN–Climate Data Record
+CERES                                          Clouds and the Earth’s Radiant Energy System
+CERFACS                                        Centre Européen de Recherche et de Formation Avancée en Calcul Scientifique
+CESM1(BGC)                                     Community Earth System Model, version 1 (biogeochemistry, or carbon cycle)
+CESM1(CAM5)                                    Community Earth System Model, version 1 (Community Atmosphere Model, version 5)
+CESM1(CISM)                                    Community Earth System Model, version 1 (ice sheet model)
+CESM1(FASTCHEM)                                Community Earth System Model, version 1 [Community Atmosphere Model with Chemistry (CAM-chem)]
+CESM1(WACCM)                                   Community Earth System Model, version 1 (Whole Atmosphere Community Climate Model)
+CFL                                            Courant–Friedrichs–Lewy
+CFMIP                                          Cloud Feedback Model Intercomparison Project
+CFS or CFSv1                                   Climate Forecast System (sometimes used alone or in conjunction with version 1)
+CFSR                                           Climate Forecast System Reanalysis
+CFSv2                                          Climate Forecast System, version 2
+CGCM                                           coupled atmosphere–ocean general circulation model
+CGCM3.1                                        CCCma Coupled Global Climate Model, version 3.1 (may also include T47 or T63 for spectral resolution of model)
+cgs                                            centimeter-gram-second
+CHAMP                                          Challenging Minisatellite Payload
+CICE                                           Los Alamos Sea Ice Model or Community Ice Code
+CIMSS                                          Cooperative Institute for Meteorological Satellite Studies
+CIN                                            convective inhibition
+CIRA                                           Cooperative Institute for Research in the Atmosphere
+CIRES                                          Cooperative Institute for Research in Environmental Sciences
+CISESS                                         Cooperative Institute for Satellite Earth System Studies
+CISM                                           Community Ice Sheet Model
+CLIMBER                                        Climate and Biosphere Model
+CLIO                                           Coupled Large-Scale Ice Ocean
+CLIPER                                         climatology and persistence statistical models
+CLIVAR                                         Climate and Ocean: Variability, Predictability and Change (for U.S. CLIVAR group: U.S. Climate Variability and Predictability Program)
+CLM3                                           Community Land Model, version 3
+CLS                                            Collecte Localisation Satellites
+CMAM                                           Canadian Middle Atmosphere Model
+CMAP                                           Climate Prediction Center (CPC) Merged Analysis of Precipitation
+CMC                                            Canadian Meteorological Centre
+CMCC                                           Centro Euro-Mediterraneo sui Cambiamenti Climatici
+CMCC-CESM                                      Centro Euro-Mediterraneo sui Cambiamenti Climatici Carbon Cycle Earth System Model
+CMCC-CM                                        Centro Euro-Mediterraneo sui Cambiamenti Climatici Climate Model
+CMCC-CMS                                       Centro Euro-Mediterraneo sui Cambiamenti Climatici Stratosphere-resolving Climate Model
+CMIP                                           Coupled Model Intercomparison Project
+CMIPx                                          phase x of CMIP [x = 3, 5, or 6 (planned)]
+CMOC                                           Canadian Model of Ocean Carbon
+CMORPH                                         CPC morphing technique
+CNES                                           Centre National d’Études Spatiales
+CNRM-CM3                                       Centre National de Recherches Météorologiques Coupled Global Climate Model, version 3
+CNRM-CM5                                       Centre National de Recherches Météorologiques Coupled Global Climate Model, version 5
+CNRS                                           Centre National de la Recherche Scientifique
+COADS                                          Comprehensive Ocean–Atmosphere Data Set
+COAMPS                                         Coupled Ocean–Atmosphere Mesoscale Prediction System
+COARE                                          Coupled Ocean–Atmosphere Response Experiment
+COART                                          Coupled Ocean–Atmosphere Radiative Transfer Model
+COCO4.5                                        Center for Climate System Research (CCSR) Ocean Component Model, version 4.5 [CCSR is now the Atmosphere and Ocean Research Institute (AORI) at the U. of Tokyo]
+CoCoRaHS                                       Community Collaborative Rain, Hail and Snow Network
+COLA                                           Center for Ocean–Land–Atmosphere Studies
+CONTRAIL                                       Comprehensive Observation Network for Trace Gases by Airliner
+CONUS                                          contiguous/conterminous United States
+COOP                                           Cooperative Observer Program
+CORE                                           Co-ordinated Ocean–Ice Reference Experiments (run by CLIVAR)
+cos                                            cosine
+COSMIC                                         Constellation Observing System for Meteorology, Ionosphere and Climate (also Cosmic-Ray Soil Moisture Interaction Code)
+COSMO                                          Consortium for Small-Scale Modeling (maintains COSMO-Model or COSMO Model)
+COSMOS                                         Cosmic-Ray Soil Moisture Observing System
+COSP                                           The CFMIP Observation Simulator Package
+COVID-19                                       coronavirus disease 2019
+CPC                                            Climate Prediction Center
+cpd                                            cycles per day
+CPHC                                           Central Pacific Hurricane Center
+CPU                                            central processing unit
+cpy                                            cycles per year
+CRCM                                           Canadian Regional Climate Model
+CRU                                            Climatic Research Unit
+CRYSTAL-FACE                                   Cirrus Regional Study of Tropical Anvils and Cirrus Layers–Florida-Area Cirrus Experiment
+CSIM                                           Community Sea Ice Model
+CSIRO                                          Commonwealth Scientific and Industrial Research Organisation
+CSIRO Mk3.0                                    Commonwealth Scientific and Industrial Research Organisation Mark 3.0
+CSIRO Mk3.6.0                                  Commonwealth Scientific and Industrial Research Organisation Mark 3.6.0
+CSM1.0                                         Climate System Model, version 1.0
+CSU–CHILL                                      Colorado State University–University of Chicago–Illinois State Water Survey
+CSV                                            comma-separated values
+CTD                                            conductivity–temperature–depth
+CTEM                                           Canadian Terrestrial Ecosystem Model
+CuPIDO                                         Cumulus Photogrammetric, In Situ, and Doppler Observations
+CWB                                            Central Weather Bureau (Taiwan)
+DAO                                            Data Assimilation Office (this is now the GMAO)
+DARLAM                                         Division of Atmospheric Research Limited Area Model
+DART                                           Data Assimilation Research Testbed
+dc                                             direct current
+DEM                                            digital elevation model
+DEMETER                                        Development of a European Multimodel Ensemble System for Seasonal-to-Interannual Prediction
+DGVM                                           dynamic global vegetation model
+DIMES                                          Diapycnal and Isopycnal Mixing Experiment in the Southern Ocean
+DISORT                                         Discrete Ordinate Radiative Transfer model
+DJF                                            December–February
+DKRZ                                           German Climate Computing Centre (Deutsches Klimarechenzentrum)
+DMSP                                           Defense Meteorological Satellite Program
+DOCIMS                                         Drizzle and Open Cells in Marine Stratocumulus field study
+DOCN                                           Climatological Data Ocean Model
+DOE                                            U.S. Department of Energy
+DOS                                            Disk Operating System
+DOTSTAR                                        Dropsonde Observations for Typhoon Surveillance near the Taiwan Region
+DSD                                            drop size distribution
+DWD                                            German Weather Service (Deutscher Wetterdienst)
+DYCOMS II                                      Second Dynamics and Chemistry of the Marine Stratocumulus field study
+DYNAMO                                         Dynamics of the Madden–Julian Oscillation (also Dynamics of North Atlantic Models)
+E-OBS                                          European daily high-resolution gridded dataset
+EarthCARE                                      Earth Cloud, Aerosol, and Radiation Explorer
+EBAF                                           Energy Balanced and Filled
+EC-EARTH                                       EC-Earth Consortium (and its Earth system model)
+EC-EARTH                                       European Consortium Earth System Model
+ECA&D                                          European Climate Assessment and Dataset
+ECBilt/CLIO                                    Earth system models of intermediate complexity Climate deBilt/Coupled large-scale ice ocean
+ECCO                                           Estimating the Circulation and Climate of the Ocean
+ECHAM5                                         no expansion used; it is very long and involves ECMWF, Hamburg, etc. (also ECHAM4)
+ECHO-G                                         ECHAM4 and the global Hamburg Ocean Primitive Equation
+ECMWF                                          European Centre for Medium-Range Weather Forecasts
+ECOFIN                                         Rat für Wirtschaft und FiNanzen
+ECPC-RSM                                       Experimental Climate Prediction Center Regional Spectral Model
+EDAS                                           Eta Data Assimilation System
+EF scale                                       enhanced Fujita scale (EF#)
+EHI                                            energy–helicity index
+ELDORA                                         Electra Doppler Radar
+EM-APEX                                        electromagnetic autonomous profiling explorer
+EMBS                                           Episodic mixing and buoyancy-sorting models
+emf                                            electromotive force
+EMIC                                           Earth system models of intermediate complexity
+EnKF                                           ensemble Kalman filter
+ENSEMBLES                                      Ensemble-Based Predictions of Climate Changes and Their Impacts
+ENSO                                           El Niño–Southern Oscillation
+ENVI                                           Environment for Visualizing Images
+EOF                                            empirical orthogonal function
+EOS                                            Earth Observing System
+EOSDIS                                         Earth Observing System Data Information System
+EPA                                            U.S. Environmental Protection Agency
+EPIC                                           Eastern Pacific Investigation of Climate Processes in the Coupled Ocean–Atmosphere System
+Eq.                                            equation
+ER-2                                           no expansion (NASA aircraft)
+ERA                                            ECMWF Re-Analysis (this prefix is now used by ECMWF as a product name without expansion)
+ERA-15                                         15-yr European Centre for Medium-Range Weather Forecasts (ECMWF) Re-Analysis
+ERA-40                                         40-yr European Centre for Medium-Range Weather Forecasts (ECMWF) Re-Analysis
+ERA-Interim                                    European Centre for Medium-Range Weather Forecasts (ECMWF) interim reanalysis
+ERA5                                           Fifth major global reanalysis produced by ECMWF
+ERB                                            earth radiation budget
+ERBE                                           Earth Radiation Budget Experiment
+ERBS                                           Earth Radiation Budget Satellite
+erf                                            error function
+erfc                                           error function (
+EROS                                           Earth Resources Observation and Science
+ERS                                            European Remote Sensing Satellite (ERS roman but ERS-2 italic)
+ERSST                                          Extended Reconstructed SST
+ERSST.v3b                                      Extended Reconstructed SST, version 3b
+ESA                                            European Space Agency
+ESGF                                           Earth System Grid Federation
+ESM                                            Earth system model
+ESMF                                           Earth System Modeling Framework
+ESRL                                           Earth System Research Laboratory
+ESWD                                           European Severe Weather Database
+et al.                                         et alia/ii/iae
+etc.                                           et cetera
+ETCCDI                                         Expert Team on Climate Change Detection and Indices
+ETH                                            Eidgenössische Technische Hochschule
+ETM+                                           Enhanced Thematic Mapper Plus
+ETOP05                                         Elevation Data for Areas Greater than 50 degrees North
+Etopo                                          no expansion (topographical maps of Canada developed by a company called Etopo)
+ETOPO2v2                                       2-minute gridded elevations/bathymetry for the world
+ETOPO5                                         5-minute gridded elevations/bathymetry for the world
+ETS                                            equitable threat score
+EU                                             Europäisch Union
+EUMETSAT                                       European Organisation for the Exploitation of Meteorological Satellites
+EUV                                            extreme ultraviolet
+F scale                                        Fujita scale (F#)
+FAIR 2.0                                       Framework to Assess International Regimes for Differentation of Commitments, version 2.0
+FAMOUS                                         Fast Met Office/U.K. Universities Simulator
+FAO                                            Food and Agriculture Organization of the United Nations
+FAR                                            false alarm rate
+FASTEM                                         Fast Emissivity Model
+FASTEX                                         Fronts and Atlantic Storm Track Experiment
+FDDA                                           four-dimensional data assimilation
+FEMA                                           Federal Emergency Management Agency
+FFT                                            fast Fourier transform
+FGGE                                           First Global Atmospheric Research Program (GARP) Global Experiment
+FGOALS-g1.0                                    Flexible Global Ocean–Atmosphere–Land System Model, gridpoint version 1.0 (source reference is for "g2," but similar)
+FGOALS-s2                                      Flexible Global Ocean–Atmosphere–Land System Model, second spectral version
+Fig.                                           figure
+FIO-ESM                                        First Institute of Oceanography (FIO) Earth System Model (ESM)
+FIRE                                           First International Satellite Cloud Climatology Project (ISCCP) Regional Experiment
+FIRE-ACE                                       First International Satellite Cloud Climatology Project (ISCCP) Regional Experiment-Arctic Cloud Experiment
+FLAME                                          Family of Linked Atlantic Model Experiments
+FM                                             frequency modulation
+FOAM-LPJ                                       Fast Ocean Atmosphere Model–Lund Potsdam Jena Land Model
+Fortran                                        Formula Translating System
+FRCGC                                          Frontier Research Center for Global Change
+FROALS                                         Flexible Regional Ocean Atmosphere Land System
+FSSP                                           forward scattering spectrometer probe (initial caps when referring to PMS product)
+FSUGSM                                         Florida State University Global Spectral Model
+FTP                                            file transfer protocol
 G20
 G7
-GKKB                    Gemeinsam Konsolidiert KörperschaftsBemessungsgrundlage
-IT                      Information Technik
-MNU                     MultiNational Unternehmen
+GAME                                           Global Energy and Water Cycle Experiment (GEWEX) Asian Monsoon Experiment
+GARP                                           Global Atmospheric Research Program
+GATE                                           Global Atmospheric Research Program (GARP) Atlantic Tropical Experiment
+GBVTD                                          ground-based velocity track display
+GCE                                            Goddard Cumulus Ensemble
+GCM                                            general circulation model (OR global climate model)
+GCM                                            general circulation model
+GCSS                                           GEWEX Cloud System Study
+GDAS                                           Global Data Assimilation System
+GDP                                            gross domestic product
+GEBA                                           Global Energy Balance Archive
+GECCO                                          German contribution to Estimating the Circulation and Climate of the Ocean
+GEFS                                           Global Ensemble Forecast System
+GEMPAK                                         General Meteorological Package
+GEOS                                           Goddard Earth Observing System (not a satellite)
+GEOS-5                                         Goddard Earth Observing System Model, version 5
+GEOSS                                          Global Earth Observation System of Systems
+GERB                                           Geostationary Earth Radiation Budget
+GES DISC                                       Goddard Earth Sciences Data and Information Services Center
+GEWEX                                          Global Energy and Water Exchanges project (formerly Global Energy and Water Cycle Experiment)
+GFDL                                           Geophysical Fluid Dynamics Laboratory
+GFDL CM2.0                                     Geophysical Fluid Dynamics Laboratory Climate Model, version 2.0
+GFDL CM2.1                                     Geophysical Fluid Dynamics Laboratory Climate Model, version 2.1
+GFDL CM2.5                                     Geophysical Fluid Dynamics Laboratory Climate Model, version 2.5
+GFDL CM3                                       Geophysical Fluid Dynamics Laboratory Climate Model, version 3
+GFDL-ESM2G                                     Geophysical Fluid Dynamics Laboratory Earth System Model with GOLD component
+GFDL-ESM2M                                     Geophysical Fluid Dynamics Laboratory Earth System Model with MOM, version 4 component
+GFS                                            Global Forecast System [may include cycle (cy) and revision (r) information]
+GFS                                            Global Forecast System [operated by NCEP]
+GHRSST                                         Group for High Resolution Sea Surface Temperature
+GIS                                            geographic information system
+GISS                                           Goddard Institute for Space Studies
+GISS-AOM                                       Goddard Institute for Space Studies, Atmosphere–Ocean Model [also GISS-Fast AOM (FAOM)]
+GISS-E2-H                                      Goddard Institute for Space Studies Model E2, coupled with HYCOM (see expansion below)
+GISS-E2-H/R-CC                                 GISS Model E2, coupled with either HYCOM or Russell and interactive terrestrial carbon cycle (and oceanic biogeochemistry)
+GISS-E2-R                                      Goddard Institute for Space Studies Model E2, coupled with the Russell ocean model
+GISS-E2CS-H/R                                  GISS Model E2 using cubed-sphere grid coupled with either HYCOM or Russell
+GISS-ER                                        Goddard Institute for Space Studies Model E, coupled with the Russell ocean model
+GISST                                          Global Sea Ice and Sea Surface Temperature dataset
+GISTEMP                                        Goddard Institute for Space Studies (GISS) Surface Temperature Analysis
+GKKB                                           Gemeinsam Konsolidiert KörperschaftsBemessungsgrundlage
+GLACE                                          Global Land–Atmosphere Coupling Experiment
+GLDAS                                          Global Land Data Assimilation System
+GLERL                                          Great Lakes Environmental Research Laboratory
+GLOWA                                          Global Change and the Hydrological Cycle
+GMAO                                           Global Modeling and Assimilation Office
+GMI                                            Global Precipitation Measurement (GPM) Microwave Imager
+GOCART                                         Goddard Chemistry Aerosol Radiation and Transport model
+GODAE                                          Global Ocean Data Assimilation Experiment
+GODAS                                          Global Ocean Data Assimilation System
+GOES                                           Geostationary Operational Environmental Satellite (GOES-1)
+GOLD                                           Generalized Ocean Layer Dynamics
+GPCC                                           Global Precipitation Climatology Centre
+GPCP                                           Global Precipitation Climatology Project
+GPI                                            Geostationary Operational Environmental Satellite (GOES) precipitation index
+GPM                                            Global Precipitation Measurement
+GPROF                                          Goddard profiling algorithm
+GPS                                            global positioning system
+GR-1                                           see R-1
+GR-2                                           see R-2
+GRACE                                          Gravity Recovery and Climate Experiment
+GRIP                                           Genesis and Rapid Intensification Processes (also Greenland Ice Core Project)
+GSFC                                           Goddard Space Flight Center
+GSI                                            Gridpoint Statistical Interpolation analysis system
+GSMaP                                          Global Satellite Mapping of Precipitation
+GSOP                                           Global Synthesis and Observations Panel
+GSS                                            Global Energy and Water Cycle Experiment (GEWEX) Cloud System Study
+GSSTF                                          Goddard Satellite-based Surface Turbulent Fluxes
+GSWP                                           Global Soil Wetness Project
+GTOPO30                                        Global 30 arc s elevation dataset
+HadAM3                                         Hadley Centre Atmosphere Model, version 3
+HadCM3                                         Hadley Centre Coupled Model, version 3
+HadCRUT4                                       Hadley Centre/Climatic Research Unit, version 4
+HadGEM1                                        Hadley Centre Global Environment Model, version 1
+HadGEMx-yy                                     Hadley Centre Global Environment Model
+HadISST                                        Hadley Centre Sea Ice and Sea Surface Temperature dataset
+HadRM3                                         Hadley Centre Regional Climate Model, version 3
+HadSLP1                                        First Hadley Centre Sea Level Pressure dataset
+HAPEX-MOBILHY                                  Hydrological Atmospheric Pilot Experiment-Modelisation du Bilan Hydrique
+HARMONIE                                       HIRLAM–ALADIN Research on Mesoscale Operational NWP in Euromed
+HBV                                            Water Balance Department of the Hydrological Bureau (Hydrologiska Byråns Vattenbalansavdelning) model
+HCDN                                           Hydro-Climatic Data Network
+HF                                             high frequency
+HiRAM                                          High Resolution Atmospheric Model
+HIRHAM                                         no expansion
+HIRLAM                                         High Resolution Limited Area Model
+HIRS                                           High Resolution Infrared Radiation Sounder
+HOAPS                                          Hamburg Ocean Atmosphere Parameters and Fluxes from Satellite Data
+HOPE                                           Hamburg Ocean Primitive Equation Model
+HRDI                                           High Resolution Doppler Imager
+HRRR                                           High-Resolution Rapid Refresh
+HRST                                           Historical Russian soil temperature
+HSAMI                                          Service Hydrométéorologique Apports Modules Intermédiaires
+HSB                                            Humidity Sounder for Brazil [on board Aqua]
+HTESSEL                                        Hydrology Tiled ECMWF Scheme of Surface Exchanges over Land
+HTML                                           Hypertext Markup Language
+HURDAT/HURDAT2                                 NHC "best track" hurricane database
+HVAR                                           hybrid variational scheme
+HVPS                                           high-volume precipitation spectrometer
+HWRF                                           Hurricane Weather Research and Forecasting Model
+HYCOM                                          Hybrid Coordinate Ocean Model
+HydroSHEDS                                     Hydrological Data and Maps Based on Shuttle Elevation Derivatives at Multiple Scales
+HyMAP                                          Hydrological Modeling and Analysis Platform
+HYSPLIT                                        Hybrid Single-Particle Lagrangian Integrated Trajectory model
+Hz, cps                                        cycles per second
+IAP                                            Institute of Atmospheric Physics
+IAPSO                                          The International Association for the Physical Sciences of the Oceans
+IASI                                           Infrared Atmospheric Sounding Interferometer
+IASI-NG                                        Infrared Atmospheric Sounding Interferometer—New Generation
+IBIS                                           Integrated Biosphere Simulator
+IBTrACS                                        International Best Track Archive for Climate Stewardship
+ICARTT                                         International Consortium for Atmospheric Research on Transport and Transformation
+ICES                                           International Council for the Exploration of the Sea
+ICESat                                         Ice, Cloud, and Land Elevation Satellite (ICESat-1, ICESat-2)
+ICOADS                                         International Comprehensive Ocean–Atmosphere Data Set
+IDL                                            Interactive Data Language
+IEEE                                           Institute of Electrical and Electronics Engineers
+IFS                                            Integrated Forecasting System
+IGBP                                           International Geosphere–Biosphere Programme
+IGY                                            International Geophysical Year
+IHOP_2002                                      International H2O Project
+Im                                             imaginary part
+IMAGE                                          Integrated Model to Assess the Global Environment
+IMERG                                          Integrated Multi-satellitE Retrievals for GPM
+IMILAST                                        Intercomparison of mid latitude storm diagnostics
+IMPROVE-2                                      second Improvement of Microphysical Parameterization through Observational Verification Experiment
+INGV                                           Istituto Nazionale di Geofisica e Vulcanologia
+INGV-SXG                                       Istituto Nazionale di Geofisica e Vulcanologia, SINTEX-G
+INM                                            Instituto Nacional de Meteorología (Spain)
+INM-CM3.0                                      Institute of Numerical Mathematics Coupled Model, version 3.0
+INM-CM4.0                                      Institute of Numerical Mathematics Coupled Model, version 4.0
+IOP                                            intensive observing/observation period
+IP                                             Internet protocol
+IPCC                                           Intergovernmental Panel on Climate Change
+IPRC                                           International Pacific Research Center
+IPSL                                           L’Institut Pierre-Simon Laplace
+IPSL-CM4                                       L’Institut Pierre-Simon Laplace Coupled Model, version 4
+IPSL-CM5A-LR                                   L’Institut Pierre-Simon Laplace Coupled Model, version 5A, low resolution
+IPSL-CM5A-MR                                   L’Institut Pierre-Simon Laplace Coupled Model, version 5A, mid resolution
+IPSL-CM5B-LR                                   L’Institut Pierre-Simon Laplace Coupled Model, version 5B, low resolution
+IR                                             infrared
+IRI                                            International Research Institute for Climate and Society
+ISBA                                           Interactions between Soil, Biosphere, and Atmosphere
+ISCCP                                          International Satellite Cloud Climatology Project
+ISLSCP                                         International Satellite Land Surface Climatology Project
+ISS                                            Integrated Sounding System (usually with NCAR)
+IT                                             Information Technik
+ITCZ                                           intertropical convergence zone
+IWC                                            ice water content
+JAMSTEC                                        Japan Agency for Marine-Earth Science and Technology
+JASMINE                                        Joint Air–Sea Monsoon Interaction Experiment
+JAXA                                           Japan Aerospace Exploration Agency
+JCOMM                                          Joint Technical Commission for Oceanography and Marine Meteorology
+JEBAR                                          joint effect of baroclinicity and relief
+JISAO                                          Joint Institute for the Study of the Atmosphere and Ocean
+JJA                                            June–August
+JMA                                            Japan Meteorological Agency
+JONSWAP                                        Joint North Sea Wave Project
+JPL                                            Jet Propulsion Laboratory
+JRA-25                                         Japanese 25-year Reanalysis Project
+JRA-55                                         Japanese 55-year Reanalysis
+JSBACH                                         Jena Scheme for Biosphere–Atmosphere Coupling in Hamburg
+JTWC                                           Joint Typhoon Warning Center
+JULES                                          Joint UK Land Environment Simulator
+KdV                                            Korteweg–de Vries
+KMA                                            Korea Meteorological Agency
+KNMI                                           Royal Netherlands Meteorological Institute
+KNMI                                           Koninklijk Nederlands Meteorologisch Instituut
+KPP                                            K-profile parameterization
+LAI                                            leaf area index
+LAN                                            local area network
+LASG                                           State Key Laboratory of Numerical Modeling for Atmospheric Sciences and Geophysical Fluid Dynamics
+LBA                                            Large-Scale Biosphere–Atmosphere Experiment
+LCL                                            lifting condensation level
+LDAS                                           Land Data Assimilation System
+LDEO                                           Lamont-Doherty Earth Observatory
+LEAF-2                                         Land Ecosystem–Atmosphere Feedback model, version 2
+LEGOS                                          Laboratoire d’Etudes en Géophysique et Océanographie Spatiale
+LEO                                            low-Earth orbiting (add hyphen after Earth if being used as an adjective)
+LES                                            large-eddy simulation
+LFC                                            level of free convection
+lhs                                            left-hand side
+LICOM                                          State Key Laboratory of Numerical Modeling for Atmospheric Sciences and Geophysical Fluid Dynamics/Institute of Atmospheric Physics (LASG/IAP) Climate Ocean Model
+LIM                                            Louvain-la-Neuve Sea Ice Model
+LIS                                            Lightning Imaging Sensor
+LMA                                            Lightning Mapping Array
+LMD                                            Laboratoire de Météorologie Dynamique
+LMDZ                                           Laboratoire de Météorologie Dynamique zoom model
+LOCH                                           Liège Ocean Carbon Heteronomous model
+LODYC                                          Laboratoire d’Océanographic Dynamique et de Climatologie (France)
+LOVECLIM                                       LOCH–VECODE–ECBILT–CLIO–AGISM Model (ESM)
+LOWTRAN                                        Low-Resolution Atmospheric Transmission
+LSM                                            land surface model
+LST                                            local standard time
+LT                                             local time
+LWC                                            liquid water content
+LWP                                            liquid water path
+M-CLASS                                        Mobile Cross-Chain Loran Atmospheric Sounding System
+M-GLASS                                        Mobile GPS/Loran Atmospheric Sounding System
+MAE                                            mean absolute error
+MAGICC                                         Model for the Assessment of Greenhouse Gas Induced Climate Change
+MAM                                            March–May
+MAPS                                           Mesoscale Analysis and Prediction System
+MARGO                                          Multiproxy Approach for the Reconstruction of the Glacial Ocean Surface
+MAS                                            MODIS Airborne Simulator
+MAST                                           Monterey Area Ship Track
+MASTER                                         MODIS/ASTER Airborne Simulator
+MATLAB                                         matrix laboratory
+MBL                                            marine boundary layer
+MCIM                                           mixed cloud isotopic model
+MCS                                            mesoscale convective system
+MDL                                            Meteorological Development Laboratory
+MERRA                                          Modern-Era Retrospective Analysis for Research and Applications
+Meso-NH                                        no expansion
+MEST                                           Korean Ministry of Education, Science, and Technology
+METAR                                          aviation routine weather report
+MeteoSwiss                                     Swiss Federal Office of Meteorology and Climatology
+MetOp                                          Meteorological Operational satellites
+MidCiX                                         Middle Latitude Cirrus Experiment
+MiKlip                                         Decadal Predictions (Mittelfristige Klimaprognosen)
+min                                            minute
+MIROC-ESM                                      Model for Interdisciplinary Research on Climate, Earth System Model
+MIROC-ESM-CHEM                                 Model for Interdisciplinary Research on Climate, Earth System Model, Chemistry Coupled
+MIROC3.2 (hires)                               Model for Interdisciplinary Research on Climate, version 3.2 (high resolution)
+MIROC3.2 (medres)                              Model for Interdisciplinary Research on Climate, version 3.2 (medium resolution)
+MIROC4h                                        Model for Interdisciplinary Research on Climate, version 4 (high resolution)
+MIROC5                                         Model for Interdisciplinary Research on Climate, version 5
+MISR                                           Multiangle Imaging SpectroRadiometer
+MITgcm                                         Massachusetts Institute of Technology General Circulation Model
+MIUBECHOG                                      Meteorological Institute of the University of Bonn, ECHO-G Model
+MJO                                            Madden–Julian oscillation
+mks                                            meter-kilogram-second
+MLS                                            Microwave Limb Sounder
+MM5                                            Fifth-generation Pennsylvania State University–National Center for Atmospheric Research Mesoscale Model
+MNU                                            MultiNational Unternehmen
+MODE                                           Method for Object-Based Diagnostic Evaluation
+MODFLOW                                        Modular three-dimensional finite-difference groundwater flow model
+MODIS                                          Moderate Resolution Imaging Spectroradiometer
+MODTRAN                                        moderate resolution atmospheric transmission
+mol wt                                         molecular weight
+MOM                                            Modular Ocean Model
+MOS                                            model output statistics
+MOSES                                          Met Office Surface Exchange Scheme
+MOSES                                          Met Office Surface Exchange Scheme
+MOZAIC                                         Measurement of Ozone and Water Vapor by Airbus In-Service
+MPAS                                           Model for Prediction Across Scales
+MPDATA                                         multidimensional positive definite advection transport algorithm
+MPI                                            Max Planck Institute
+MPI-ESM-LR                                     Max Planck Institute Earth System Model, low resolution
+MPI-ESM-MR                                     Max Planck Institute Earth System Model, medium resolution
+MPI-ESM-P                                      Max Planck Institute Earth System Model, paleoclimate
+MPI-OM                                         Max Planck Institute Ocean Model
+MRF                                            Medium-Range Forecast Model (predecessor to GFS, 2002)
+MRI-AGCM3.2H                                   Meteorological Research Institute Atmospheric General Circulation Model, version 3.2 (high resolution)
+MRI-AGCM3.2S                                   Meteorological Research Institute Atmospheric General Circulation Model, version 3.2 (super-high resolution)
+MRI-CGCM1                                      Meteorological Research Institute Coupled Atmosphere–Ocean General Circulation Model, version 1
+MRI-CGCM2.3.2a                                 Meteorological Research Institute Coupled Atmosphere–Ocean General Circulation Model, version 2.3.2a
+MRI-CGCM3                                      Meteorological Research Institute Coupled Atmosphere–Ocean General Circulation Model, version 3
+MRI-ESM1                                       Meteorological Research Institute Earth System Model, version 1
+MRMS                                           Multi-Radar Multi-Sensor (MRMS) system
+MSC                                            Meteorological Service of Canada
+MSL                                            above mean sea level
+MSS                                            Multispectral Scanner
+MSU                                            Microwave Sounding Unit
+MUCAPE                                         most unstable CAPE
+MUCIN                                          most unstable CIN
+MYJ                                            Mellor–Yamada–Janjić
+MYNN                                           Mellor–Yamada–Nakanishi–Niino
+MySQL                                          My Structured Query Language
+NAM                                            North American Mesoscale Forecast System
+NAO                                            North Atlantic Oscillation
+NARCCAP                                        North American Regional Climate Change Assessment Program
+NARR                                           North American Regional Reanalysis
+NASA                                           National Aeronautics and Space Administration
+NCAR                                           National Center for Atmospheric Research
+NCDC                                           National Climatic Data Center
+NCEI                                           National Centers for Environmental Information
+NCEP                                           National Centers for Environmental Prediction
+NCODA                                          Navy Coupled Ocean Data Assimilation
+NDBC                                           National Data Buoy Center
+NDVI                                           normalized difference vegetation index
+NEMO                                           Nucleus for European Modelling of the Ocean
+NERC                                           Natural Environment Research Council
+NESDIS                                         National Environmental Satellite, Data, and Information Service
+netCDF                                         Network Common Data Form
+NEWS-e                                         NSSL Experimental Warn-on-Forecast System for ensembles
+NEXRAD                                         Next Generation Weather Radar
+NGDC                                           National Geophysical Data Center
+NGO                                            nongovernmental organization
+NH                                             Northern Hemisphere
+NHC                                            National Hurricane Center
+NLDAS                                          North American Land Data Assimilation System
+NLDN                                           National Lightning Detection Network
+NMM                                            Nonhydrostatic Mesoscale Model [typically used in conjunction with WRF (WRF-NMM)]
+NMQ                                            National Mosaic and Multi-Sensor Quantitative Precipitation Estimation (QPE)
+NOAA                                           National Oceanic and Atmospheric Administration
+Noah                                           NOAA/NCEP–Oregon State University–Air Force Research Laboratory–NOAA/Office of Hydrology land surface model
+Noah-MP                                        Noah LSM with multiparameterization (or multiphysics) options
+NOC                                            National Oceanography Centre
+NODC                                           National Oceanographic Data Center
+NOGAPS                                         Navy Operational Global Atmospheric Prediction System
+NorESM1-M                                      Norwegian Earth System Model, version 1 (intermediate resolution)
+NorESM1-ME                                     NorESM1-M with carbon cycling (and biogeochemistry)
+NPOESS                                         National Polar-orbiting Operational Environmental Satellite System
+NRL                                            Naval Research Laboratory
+NSF                                            National Science Foundation
+NSFC                                           National Natural Science Foundation of China
+NSHARP                                         Skew-T Hodograph Analysis and Research Program
+NSIDC                                          National Snow and Ice Data Center
+NSIPP                                          NASA’s Seasonal-to-Interannual Prediction Project
+NSSL                                           National Severe Storms Laboratory
+NVAP                                           NASA’s Water Vapor Project
+NWP                                            numerical weather prediction
+NWS                                            National Weather Service
+OAFlux                                         objectively analyzed air–sea fluxes
+OAP                                            optical array probe
+OAR                                            Office of Oceanic and Atmospheric Research
+OASIS 2.0                                      Ocean Atmosphere Sea Ice Soil, version 2.0
+ODE                                            ordinary differential equation
 OECD
+OFES                                           Ocean General Circulation Model for the Earth Simulator
+OGCM                                           Ocean General Circulation Model
+OGCM                                           ocean GCM
+OISST2 or OISSTv2                              Optimum Interpolation Sea Surface Temperature, version 2
+OLI                                            Operational Land Imager
+OLR                                            outgoing longwave radiation
+ONR                                            Office of Naval Research
+OPA                                            Océan Parallélisé  [e.g., Océan Parallélisé (OPA) 8.1, now part of NEMO]
+OPTRAN                                         optical path transmittance
+OPYC3                                          Ocean Isopycnal Model
+ORCA                                           no expansion (an OGCM grid mesh, e.g., ORCA2 for 2° and ORCA05 for 0.5° projection)
+ORCHIDEE                                       Organizing Carbon and Hydrology in Dynamic Ecosystems
+OS/2                                           Operating System/2
+OSCAR                                          Ocean Surface Currents Analyses–Real Time
+OSSE                                           observing system simulation experiment
+OWLeS                                          Ontario Winter Lake-effect Systems (OWLeS) field campaign
+PATMOS-x                                       Pathfinder Atmospheres–Extended
+PBL                                            planetary boundary layer
+PC                                             personal computer
+PCA                                            principal component analysis
+PCASP                                          passive cavity aerosol spectrometer probe
+PCM                                            Parallel Climate Model
+PCMDI                                          Program for Climate Model Diagnosis and Intercomparison
+PDE                                            partial differential equation
+PDF                                            Portable Document Format
+PDF/pdf                                        probability density/distribution function
+PDO                                            Pacific decadal oscillation
+PDSI                                           Palmer drought severity index
+PERSIANN                                       Precipitation Estimation from Remotely Sensed Information Using Artificial Neural Networks
+PERSIANN-CCS                                   PERSIANN–Cloud Classification System
+PILPS                                          Project for the Intercomparison of Land-Surface Parameterization Schemes
+PIRATA                                         Prediction and Research Moored Array in the Tropical Atlantic
+PIZA                                           Population-Interaction Zones for Agriculture
+PMEL                                           Pacific Marine Environmental Laboratory
+PMIP                                           Paleoclimate Modelling Intercomparison Project
+PO.DAAC                                        Physical Oceanography Distributed Active Archive Center
+POAMA-1                                        Predictive Ocean Atmosphere Model for Australia
+POD                                            probability of detection
+POEM                                           Potsdam Earth Model
+POES                                           Polar(-orbiting) Operational Environmental Satellite
+POLDER                                         Polarization and Directionality of the Earth's Reflectances
+POM                                            Princeton Ocean Model
+POP                                            Parallel Ocean Program
+PoP                                            probability of precipitation
+PORT                                           Parallel Offline Radiative Transfer
+ppb                                            parts per billion
+PPE                                            perturbed physics ensemble
+PPI                                            plan position indicator
+ppm                                            parts per million
+ppmv                                           parts per million by volume
+PR                                             Precipitation Radar
+PRE-STORM                                      Preliminary Regional Experiment for STORM-Central
+PREDICT                                        Pre-Depression Investigation of Cloud-systems in the Tropics
+PRF                                            pulse repetition frequency
+PRISM                                          Parameter-Elevation Regressions on Independent Slopes Model
+PRMS                                           Precipitation-Runoff Modeling System
+PROBE                                          Program for Boundary Layers in the Environment
+PRUDENCE                                       Prediction of Regional Scenarios and Uncertainties for Defining European Climate Change Risks and Effects
+psu                                            practical salinity unit
+PV                                             potential vorticity
+QBO                                            quasi-biennial oscillation
+QCCCE                                          Queensland Climate Change Centre of Excellence
+QPE                                            quantitative precipitation estimation
+QPF                                            quantitative precipitation forecast
+QTCM1                                          Quasi-equilibrium Tropical Circulation Model
+QuikSCAT                                       Quick Scatterometer (no italics, NASA is fine if included by author)
+R-1                                            the Kalnay et al. (1996)/Kistler et al. (2001) NCEP–NCAR reanalyses (aka Reanalysis-1, Global Reanalysis 1, GR-1, GR1, R1, and NCEP-1)
+R-2                                            NCEP–DOE AMIP-II reanalysis (also referred to as Reanalysis-2, Global Reanalysis 2, GR-2, GR2, R2, and NCEP-2)
+R/V                                            research vessel
+RACMO2                                         Regional Atmospheric Climate Model, version 2
+RADS                                           Radar Altimeter Database System
+RAFOS                                          not an acronym; no expansion
+RAINEX                                         Hurricane Rainband and Intensity Change Experiment
+RAM                                            random-access memory
+RAMS                                           Regional Atmospheric Modeling System
+RAP                                            Rapid Refresh
+RAPID–MOCHA                                    Rapid Climate Change–Meridional Overturning Circulation and Heatflux Array
+RASS                                           radio acoustic sounding system
+RCA                                            Rossby Center Regional Atmospheric Model
+RCM                                            regional climate model (refers to a generic regional climate model)
+RCP                                            representative concentration pathway
+Re                                             real part
+READER                                         Reference Antarctic Data for Environmental Research
+REAL                                           Raman-shifted Eye-safe Aerosol Lidar
+RegCM3                                         Regional Climate Model, version 3
+RH                                             relative humidity
+RHI                                            range–height indicator
+rhs                                            right-hand side
+rms/RMS                                        root-mean-square
+rmse/RMSE                                      root-mean-square error
+RMW                                            radius of maximum winds
+ROM                                            read-only memory
+ROMS                                           Regional Ocean Modeling System
+RRTM                                           Rapid Radiative Transfer Model
+RRTMG                                          RRTM for GCMs
+RT                                             radiative transfer
+RTTOV                                          Radiative Transfer for TOVS
+RUC                                            Rapid Update Cycle
+RUC                                            Rapid Update Cycle
+S-Pol                                          S-band dual-polarization Doppler radar
+S2S                                            Subseasonal to Seasonal Prediction project
+SAC-SMA                                        Sacramento Soil Moisture Accounting (SAC-SMA) model
+SACZ                                           South Atlantic convergence zone
+SAGE                                           Stratospheric Aerosol and Gas Experiment
+SCIAMACHY                                      Scanning Imaging Absorption Spectrometer for Atmospheric Cartography
+SCSMEX                                         South China Sea Monsoon Experiment
+SeaWiFS                                        Sea-Viewing Wide Field-of-View Sensor
+SECHIBA                                        Schématisation des Échanges Hydriques à l’Interface Biosphère et l'Atmosphère
+SEVIRI                                         Spinning Enhanced Visible and Infrared Imager
+SGML                                           Standard Generalized Markup Language
+SH                                             Southern Hemisphere
+SHADOZ                                         Southern Hemisphere Additional Ozonesondes
+SHARPpy                                        Sounding and Hodograph Analysis and Research Program in Python
+SHEBA                                          Surface Heat Budget of the Arctic Ocean
+SHIFOR                                         Statistical Hurricane Intensity Forecast model
+SHIPS                                          Statistical Hurricane Intensity Prediction Scheme
+SI units                                       International System of Units
+SiB                                            Simple Biosphere Model
+SINTEX                                         Scale Interaction Experiment
+SINTEX-F                                       SINTEX–Frontier Research Center for Global Change (FRCGC) model
+SINTEX-G                                       see INGV-SXG
+SIRS                                           Solar and Infrared Radiation Station
+SIRTA                                          Site Instrumental de Recherche en Télédétection Atmosphérique
+SLP                                            sea level pressure
+SMAP                                           Soil Moisture Active Passive (mission)
+SMMR                                           Scanning Multichannel Microwave Radiometer
+SMOS                                           Soil Moisture Ocean Salinity (mission/satellite)
+SNOTEL                                         Snowpack Telemetry
+SNR                                            signal-to-noise ratio
+SODA                                           Simple Ocean Data Assimilation
+SOFAR                                          sound fixing and ranging
+SOI                                            Southern Oscillation index
+SOLAS                                          Surface Ocean–Lower Atmosphere Study
+SOM                                            slab ocean model
+SON                                            September–November
+SPCZ                                           South Pacific convergence zone
+SPOT                                           Système Pour l’Observation de la Terre
+SRB                                            surface radiation budget (caps for the NASA/GEWEX database)
+SRES                                           Special Report on Emissions Scenarios
+SRTM                                           Shuttle Radar Topography Mission
+SRTM30                                         SRTM global bathymetry and elevation data at 30 arc s resolution
+SRTM30_PLUS                                    SRTM global bathymetry and elevation data at 30 arc s resolution with data voids filled
+SSA                                            sea surface anomaly
+SSALTO                                         Segment Sol multimissions d’ALTimétrie, d’Orbitographie et de localisation précise
+SSH                                            sea surface height
+SSM/I                                          Special Sensor Microwave Imager
+SSM/IS                                         Special Sensor Microwave Imager/Sounder
+SSM/T                                          Special Sensor Microwave Temperature Profiler
+SST                                            sea surface temperature
+SSTA                                           sea surface temperature anomaly
+SSU                                            Stratospheric Sounding Unit
+STEM/STEAM                                     science, technology, engineering (arts), and math
+STORM-FEST                                     Storm-scale Operational and Research Meteorology-Fronts Experiment Systems Test
+STP                                            significant tornado parameter
+STP                                            standard temperature and pressure
+Suomi NPP/SNPP                                 Suomi National Polar-Orbiting Partnership
+SURFRAD                                        Surface Radiation Budget Network
+SVAT                                           soil–vegetation–atmosphere transfer
+SVD                                            singular value decomposition
+SWAT                                           Soil and Water Assessment Tool
+SWE                                            snow water equivalent
+T-REX                                          Terrain-Induced Rotor Experiment
+TAO                                            Tropical Atmosphere Ocean (caps when buoy array is being discussed)
+TAR                                            Third Assessment Report
+TCP/IP                                         Transmission Control Protocol/Internet protocol suite
+TCPF                                           Tropical Cyclone Precipitation Feature database
+TELEX                                          Thunderstorm Electrification and Lightning Experiment
+TEPPS                                          Tropical East Pacific Process Studies
+THC                                            thermohaline circulation
+THORPEX                                        The Observing System Research and Predictability Experiment
+TIGGE                                          THORPEX Interactive Grand Global Ensemble
+TIROS                                          Television and Infrared Observation Satellite
+TIRS                                           Thermal Infared Sensor
+TITAN                                          Thunderstorm Identification, Tracking, Analysis, and Nowcasting
+TKE                                            turbulent/turbulence kinetic energy
+TM                                             Thematic Mapper (as in Landsat TM)
+TMI                                            Tropical Rainfall Measuring Mission (TRMM) Microwave Imager
+TMPA                                           Tropical Rainfall Measuring Mission (TRMM) Multisatellite Precipitation Analysis
+TOA                                            top of the atmosphere
+TOGA COARE                                     Tropical Ocean and Global Atmosphere Coupled Ocean–Atmosphere Response Experiment
+TOMS                                           Total Ozone Mapping Spectrometer
+TOPEX                                          Ocean Topography Experiment [often (TOPEX)/Poseidon (T/P)]
+TOPMODEL                                       not an acronym; no expansion
+TOVS                                           TIROS Operational Vertical Sounder
+TPW                                            total precipitable water
+TPXO                                           Oregon State University TOPEX/Poseidon Global Inverse Solution tidal model
+TRIFFID                                        Top-down Representation of Interactive Foliage and Flora Including Dynamics
+TRITON                                         Triangle Trans-Ocean Buoy Network
+TRMM                                           Tropical Rainfall Measuring Mission
+UARS                                           Upper Atmosphere Research Satellite
+UAV                                            unmanned aerial vehicle (caps are used for ARM Project’s Unmanned Aerospace Vehicle)
+UCAR                                           University Corporation for Atmospheric Research
+UHF                                            ultrahigh-frequency
+UHI                                            urban heat island
+UKMO                                           Met Office
+UNEP                                           United Nations Environment Programme
+UNFCCC                                         United Nations Framework Convention on Climate Change
+UNIX/Unix                                      a computer operating system
+URL                                            uniform resource locator
+USB                                            universal serial bus
+USDA                                           U.S. Department of Agriculture
+USDM                                           U.S. Drought Monitor
+USGS                                           U.S. Geological Survey
+USHCN                                          U.S. Historical Climatology Network
+UTC                                            coordinated universal time
+UTM                                            universal transverse Mercator
+UV                                             ultraviolet
+VAD                                            velocity–azimuth display
+VAMOS                                          Variability of American Monsoon Systems
+VAPIC                                          Water Vapour Profiling Inter-Comparison field experiment
+VEMAP                                          Vegetation-Ecosystem Modeling and Analysis Program
+VHF                                            very high frequency
+VIIRS                                          Visible Infrared Imaging Radiometer Suite
+VIL                                            vertically integrated liquid water content
+VIRS                                           Visible and Infrared Scanner
+VORTEX                                         Verification of the Origins of Rotation in Tornadoes Experiment
+w.r.t.                                         with respect to
+WCR                                            Wyoming Cloud Radar
+WCRP                                           World Climate Research Programme
+WDM6                                           WRF double-moment 6-class
+WDSS-II                                        Warning Decision Support System–Integrated Information
+WEAP                                           Weather Evaluation and Planning
+WES                                            wind–evaporation–SST [often with “feedback”]
+WGCM                                           Working Group on Coupled Modelling
+WHOI                                           Woods Hole Oceanographic Institution
+Wi-Fi                                          local area wireless network
+WISHE                                          wind-induced surface heat exchange
+WKBJ                                           Wentzel–Kramers–Brillouin–Jeffreys (sometimes just WKB)
+WMO                                            World Meteorological Organization
+WOCE                                           World Ocean Circulation Experiment
+WSM3                                           WRF single-moment 3-class
+WSM6                                           WRF single-moment 6-class microphysics scheme
+WSR-88D                                        Weather Surveillance Radar-1988 Doppler
+XBT                                            expendable bathythermograph
+XCTD                                           expendable CTD
+XML                                            Extensible Markup Language
+yr                                             year
+YSU                                            Yonsei University
