@@ -26,7 +26,7 @@ A                                         Ampere
 A10                                       Atlantic 10 Conference
 A1C                                       Airman First Class
 A4                                        many, including a European standard office paper size; see entry
-aa                                        Afar language (ISO 639-1 code)
+aa                                        Afar language
 aA                                        Attoampere
 AA                                        achieved availability,Alcoholics Anonymous, Armed Forces Americas (postal symbol),Aruba (FIPS 10-4 territory code), assembly area,Automobile Association,avenue of approach
 AAA                                       administration, authorization, and authentication,American Automobile Association ("Triple-A"),anti-aircraft artillery,Amateur Athletic Association (of England),Asistencia Asesoría y Administración (Spanish, "Assistance, Consulting, and Administration"— original name of Mexican professional wrestling promotion Lucha Libre AAA Worldwide)
@@ -53,7 +53,7 @@ AANEAS                                    Anglo-Australian Near-Earth Asteroid S
 AAODL                                     Atmospheric Aerosols and Optics Data Library
 AAP                                       advanced acquisition plan,Allied administrative publication,American Academy of Pediatrics
 AAPC                                      Accounting and Auditing Policy Committee
-aar                                       Afar language (ISO 639-2 code)
+aar                                       Afar language
 AAR                                       after-action review,Association of American Railroads
 AARP                                      (i/s) American Association of Retired Persons (now officially known only by the initials)
 AAS                                       Advanced Automation System,American Astronomical Society ("double-A-S")
@@ -61,7 +61,7 @@ AASPEM                                    advanced air-to-air system performance
 AAT                                       Australian Antarctic Territory
 AAV                                       Amphibious Assault Vehicle
 AAWC                                      anti-air warfare commander
-ab                                        Abkhaz language (ISO 639-1 code)
+ab                                        Abkhaz language
 AB                                        Able Seaman (both the rank and the occupation), Alberta (postal symbol)
 ABA                                       Adriatic Basketball Association,American Bar Association,American Basketball Association,American Beverage Association,American Bicycle Association,American Birding Association,Australian Broadcasting Authority
 ABB                                       ASEA Brown Boveri (Swiss-Swedish multinational company)
@@ -73,7 +73,7 @@ ABET                                      Accreditation Board for Engineering an
 ABFIST                                    Advanced Bradley Full Crew Interactive Skills Trainer
 ABGI                                      Addington-Barker Group International
 ABIN                                      Agência Brasileira de Inteligência (Brazilian Intelligence Agency)
-abk                                       Abkhaz language (ISO 639-2 code)
+abk                                       Abkhaz language
 ABL                                       American Basketball League
 ABLE                                      AirBorne Law Enforcement (police air support unit)
 ABM                                       anti-ballistic missile-Asynchronous Balanced Mode-automated banking machine
@@ -85,7 +85,7 @@ ABS                                       acrylonitrile butadiene styrene,anti-l
 ABSA                                      Amalgamated Banks of South Africa ("ab-sa")
 ABSTRIPS                                  abstraction-based STRIPS
 ABV                                       Alcohol by volume
-ABW                                       Aruba (ISO 3166 trigram)
+ABW                                       Aruba
 aC                                        Attocoulomb
 Ac                                        Actinium
 AC                                        Adriamycin-Cyclophosphamide (chemotherapy),Air Conditioning,Aircraftman,Alternating Current,Altocumulus,ante Christum (Latin, "before Christ"; see BC),ante cibum (Latin, "before meals"), Antigua and Barbuda (FIPS 10-4 country code), Associazione Calcio (Italian, "football (soccer) club"),A/C-Air Conditioned/Conditioning-Aircraft
@@ -140,7 +140,8 @@ ACTU                                      Australian Council of Trade Unions
 ACU                                       American Conservative Union
 ACUF                                      BGN Advisory Committee on Undersea Features, American Conservative Union Foundation
 ACV                                       Armoured Combat Vehicle
-AD                                        Air Defence-Andorra (ISO 3166 digram)-Anno Domini (Latin, "In the year of our Lord")
+AD                                        Air Defence-Andorra
+AD                                        Anno Domini
 ADA
 ADAC                                      Allgemeiner Deutscher Automobil-Club (German, "General German Automobile Club")
 ADAGE                                     Air Defense Air to Ground Engagement (simulation)
@@ -171,9 +172,14 @@ ADSR                                      Attack, Decay, Sustain, Release (sound
 ADT                                       Atlantic Daylight Time (UTC−3 hours)
 ADTB                                      Army Doctrine and Training Bulletin
 ADW                                       Air Defence Warning
-ae                                        Avestan language (ISO 639-1 code)
-AE                                        Armed Forces Africa/Canada/Europe/Middle East (postal symbol),United Arab Emirates (ISO 3166 digram; FIPS 10-4 country code), Artix Entertainment,American Eagle,A&E- Arts & Entertainment Network, the original name for the U.S. TV channel now known as A&E Network
-AED                                       United Arab Emirates dirham (ISO 4217 currency code)
+ae                                        Avestan language
+AE                                        Armed Forces Africa/Canada/Europe/Middle East (postal symbol)
+AE                                        United Arab Emirates
+AE                                        Artix Entertainment,
+AE                                        American Eagle
+AE                                        A&E- Arts & Entertainment Network
+AE                                        U.S. TV channel
+AED                                       United Arab Emirates dirham
 AEDT                                      Australian Eastern Daylight Time
 AEF                                       American Expeditionary Force
 AEGIS                                     Airborne Early warning Ground environment Interface Segment (fake etymology)
@@ -181,10 +187,14 @@ AESR                                      Aeronautical Equipment Service Record
 AEST                                      Australian Eastern Standard Time
 aet                                       After extra time (Football)
 AEW                                       Airborne early warning,Airborne electronic warfare,All Elite Wrestling (US professional wrestling promotion),AF[edit]
-af                                        Afrikaans language (ISO 639-1 code)
+af                                        Afrikaans language
 aF                                        Attofarad
-AF                                        Afghanistan (FIPS 10-4 country code; ISO 3166 digram), Air Force,As fuck
-AFA                                       U.S. Air Force Academy,Asociación del Fútbol Argentino (Spanish, "Argentine Football Association")
+AF                                        Afghanistan
+AF                                        Air Force
+AF                                        As fuck
+AFA                                       U.S. Air Force Academy
+AFA                                       Asociación del Fútbol Argentino
+AFA                                       Argentine Football Association
 AFAIC                                     As Far As I'm Concerned
 AFAICT                                    As Far As I Can Tell
 AFAIK                                     As Far As I Know
@@ -197,9 +207,10 @@ AfD                                       Allianz für Deutschland ("Alliance fo
 AFD                                       Active Format Description, a technical standard for TV or set-top box decoders,Advanced Format Drive, a type of computing storage device,Adjustable-frequency drive,Adult Film Database, web-based database of adult cinema,Agence française de développement ("French Development Agency"), a French international development agency,Alliance des forces démocratiques (French; "Alliance of Democratic Forces"), an Ivorian political alliance,Alliance for Freedom and Democracy, an Eritrean political party
 AFDB                                      African Development Bank
 AFES                                      Automatic Fire Extinguishing System
-AFG                                       Afghanistan (ISO 3166 trigram)
+AFG                                       Afghanistan
 AFGAM                                     Amazon Facebook Google Apple Microsoft
-AFI                                       French Territory of the Afars and Issas (ISO 3166 trigram; obsolete since 1977), "Agencia Federal de Investigaciónes" (México)
+AFI                                       French Territory of the Afars and Issas
+AFI                                       Agencia Federal de Investigaciónes
 AFIS                                      Automated Fingerprint Identification System,American Forces Information Service
 AFIST                                     Abrams Full Crew Interactive Skills Trainer
 AFJ                                       April Fool's Joke
@@ -207,26 +218,35 @@ AFK                                       Away From Keyboard (Internet chat abbr
 AFL                                       American Federation of Labor,American Football League — either the 1960s league that merged into the National Football League, or one of several other leagues of American football,Arena Football League,Australian Football League,AFL-CIO-American Federation of Labor-Congress of Industrial Organizations
 AFLAC                                     American Family Life Assurance Company of Columbus
 AFM                                       Army Field Manual (UK; the U.S. more frequently uses just FM)-Atomic Force Microscope-Aviation Fleet Maintenance
-AFN                                       Afghani (ISO 4217 currency code)
+AFN                                       Afghani
 AFO                                       Association of Field Ornithologists
 AFOSR                                     U.S. Air Force Office of Scientific Research
 AFP                                       Agence France-Presse (French, "French Press Agency"),Australian Federal Police
 AFQT                                      Armed Forces Qualification Test
-afr                                       Afrikaans language (ISO 639-2 code)
+afr                                       Afrikaans language
 AFRC                                      Air Force Reserve Command
 AFRL                                      Air Force Research Laboratory
-AFRRI                                     (i, U.S.) Armed Forces Radiobiology Research Institute
+AFRRI                                     Armed Forces Radiobiology Research Institute
 AFRTS                                     Armed Forces Radio and Television Service
-AFS                                       Active Front Steering,Air Facility Sub-System,Amniotic Fluid-derived Stem cell,AFS&A or AFSA-U.S. Air Force Studies and Analysis
-AFSC                                      U.S. Air Force Staff College (obsolete; replaced with JFSC),U.S. Air Force Systems Command
-AFSCN                                     U.S. Air Force Satellite Control Network
+AFS                                       Active Front Steering,
+AFS                                       Air Facility Sub-System
+AFS                                       Amniotic Fluid-derived Stem cell
+AFS                                       Air Force Studies and Analysis
+AFSC                                      Air Force Staff College
+AFSC                                      Air Force Systems Command
+AFSCN                                     Air Force Satellite Control Network
 AFSPC                                     Air Force Space Command
 AFT                                       American Farmland Trust
 AFV                                       armoured fighting vehicle
-AFWA                                      Air Force Weather Agency,Association of Fish and Wildlife Agencies,AG[edit]
+AFWA                                      Air Force Weather Agency
+AFWA                                      Association of Fish and Wildlife Agencies
 ag                                        Attogram
-Ag                                        Silver (Latin argentum)
-AG                                        air gunner,Aktiengesellschaft (German, "incorporated"), Algeria (FIPS 10-4 country code),Antigua and Barbuda (ISO 3166 digram),Assemblies of God
+Ag                                        Silver
+AG                                        air gunner
+AG                                        Aktiengesellschaft
+AG                                        Algeria
+AG                                        Antigua and Barbuda
+AG                                        Assemblies of God
 AGA                                       AB Gas-accumulator ("ah-gah", Swedish company),Advanced Graphics Architecture
 AGARD                                     Advisory Group for Aerospace Research and Development
 AGARDograph                               Advanced Guidance for Alliance Research and Development publication
@@ -239,7 +259,7 @@ AGI                                       Auxiliary Group Intelligence
 AGL                                       Above Ground Level
 AGM                                       Annual General Meeting
 AGN                                       Active Galactic Nucleus
-AGO                                       Angola (ISO 3166 trigram)
+AGO                                       Angola
 AGP                                       Accelerated Graphics Port
 AGRICOLA                                  Agriculture Online Access
 AGS                                       Alaska Ground Station (LandSat)
@@ -256,8 +276,14 @@ AHPCRC                                    Army High Performance Computing Resear
 AHQ                                       Air Headquarters
 AHRQ                                      Agency for Healthcare Research and Quality
 AHS                                       American Housing Survey
-AI                                        Air Interdiction,Amnesty International,Artificial Insemination,Artificial Intelligence, Anguilla (ISO 3166 digram)
-AIA                                       Aerospace Industries Association,American Institute of Architects, Anguilla (ISO 3166 trigram)
+AI                                        Air Interdiction
+AI                                        Amnesty International
+AI                                        Artificial Insemination
+AI                                        Artificial Intelligence
+AI                                        Anguilla
+AIA                                       Aerospace Industries Association
+AIA                                       American Institute of Architects
+AIA                                       Anguilla
 AIAA                                      American Institute of Aeronautics and Astronautics
 AIC                                       African Independent Church,Animal Identification Coordinator
 AICD                                      Australian Institute of Company Directors
@@ -278,27 +304,31 @@ Ajax                                      Asynchronous JavaScript And XML
 AJD                                       Astronomical Julian day
 AJP                                       Allied Joint Publication
 AJPW                                      All Japan Pro Wrestling
-ak                                        Akan languages (ISO 639-1 code)
+ak                                        Akan languages
 aK                                        Attokelvin
 AK                                        Alaska (postal symbol)
-aka                                       Akan languages (ISO 639-2 code)
+aka                                       Akan languages
 AKA                                       Above knee amputation (orthopaedic usage)
 AKDT                                      Alaska Standard Daylight Saving Time (UTC−8 hours)
 AKP                                       Adalet ve Kalkınma Partisi (Turkish, "Justice and Development Party")
 AKST                                      Alaska Standard Time (UTC−9 hours)
 aL                                        Attolitre
 Al                                        Aluminium
-AL                                        Alabama (postal symbol),Albania (FIPS 10-4 country code; ISO 3166 digram), Anno Lucis (Latin, "Year of Light", in Masonic tradition, most often seen on plaques bearing the founding dates of buildings, in years AD and years AL)
-ALA                                       Åland Islands (ISO 3166 trigram)
+AL                                        Alabama (postal symbol)
+AL                                        Albania
+AL                                        Anno Lucis
+ALA                                       Åland Islands
 ALAP                                      As Long/Late As Possible
 ALARM                                     Air-Launched Anti-Radar Missile
-ALB                                       Albania (ISO 3166 trigram)
+ALB                                       Albania
 ALD                                       Accounting Line Designator (nuclear weapon targeting)
 ALERT                                     Advanced Linked Extended Reconnaissance and Targeting-Attack and Launch Early Reporting to Theatre
-ALF                                       Africa Leadership Forum,Alien Life Form (cf. ALF (TV series)),Animal Liberation Front
-ALG                                       Algeria (IOC and FIFA trigram, but not ISO 3166)
+ALF                                       Africa Leadership Forum
+ALF                                       Alien Life Form
+ALF                                       Animal Liberation Front
+ALG                                       Algeria
 ALGOL                                     ALGOrithmic Language
-ALL                                       Albanian lek (ISO 4217 currency code)
+ALL                                       Albanian lek
 ALOA                                      Associated Locksmiths of America, Inc.
 ALOC                                      Air Lines Of Communication, Average Length of Calls
 ALPA                                      Air Line Pilots Association
@@ -307,20 +337,24 @@ ALSHS                                     Abraham Low Self-Help Systems
 ALSP                                      Aggregate Level Simulation Protocol
 ALTACS                                    Automated decision Logic Tactical Air Combat Simulation
 ALTE                                      Association of Language Testers in Europe
-am                                        Amharic language (ISO 639-1 code),Attometre
+am                                        Amharic language
+am                                        Attometre
 Am                                        Americium
-AM                                        many, including Amplitude Modulation and Ante Meridiem; see entry, Armenia (FIPS 10-4 country code; ISO 3166 digram)
+AM                                        many, including Amplitude Modulation and Ante Meridiem; see entry,
+AM                                        Armenia
 AM1                                       Airman 1st class
 AMA                                       American Medical Association,Australian Medical Association
 AMAPS                                     Aircraft, Missile, Avionics Performance Simulation
 AMC                                       Adaptive modulation and coding (digital communications),U.S. Air Mobility Command,American Motors Corporation,American Movie Classics (TV network; now known simply by the initials),U.S. Army Materiel Command
 AMCB                                      U.S. Army/Marine Corps Board
-AMD                                       Advanced Micro Devices,Age-related Macular Degeneration, Armenian dram (ISO 4217 currency code)
+AMD                                       Advanced Micro Devices
+AMD                                       Age-related Macular Degeneration
+AMD                                       Armenian dram
 AMF                                       Afghan Military Force
 AMFOM                                     Advanced Missile Fly Out Model ("am-fomm")
 AMFR                                      Age-specific Marital Fertility Rate,Amplitude Modulation Following Response
 AMFRS                                     Advanced Multi-Function Radio Frequency System,Automatic Multisensor Feature-based Recognition System
-amh                                       Amharic language (ISO 639-2 code)
+amh                                       Amharic language
 AML                                       Acute Myeloid Leukaemia
 AMLCD                                     Active Matrix Liquid Crystal Display
 AMLO                                      Andrés Manuel López Obrador (Mexican politician),Anti-Money Laundering Office — separate government agencies in Taiwan and Thailand
@@ -335,27 +369,33 @@ AMSAA                                     (i/a) U.S. Army Materiel Systems Analy
 AMSO                                      (i/a) U.S. Army Model and Simulation Office
 AMSU                                      Advanced Microwave Sounding Unit
 AMTE                                      UK Admiralty Marine Technology Establishment (1977-1984)
-an                                        Aragonese language (ISO 639-1 code)
+an                                        Aragonese language
 aN                                        Attonewton
-AN                                        Andorra (FIPS 10-4 country code),Netherlands Antilles (ISO 3166 digram)
+AN                                        Andorra
+AN                                        Netherlands Antilles
 ANA                                       Administration for Native Americans,Afghan National Army,All Nippon Airways,Anti-Nuclear Anti-body, Australian National Airways,Australian Natives' Association
 ANC                                       African National Congress
-AND                                       Andorra (ISO 3166 trigram)
+AND                                       Andorra
 ANFO                                      Ammonium nitrate/fuel oil (explosive)
-ANG                                       Air National Guard, Angola (IOC and FIFA trigram, but not ISO 3166), Netherlands Antillian guilder (ISO 4217 currency code)
+ANG                                       Air National Guard
+ANG                                       Angola
+ANG                                       Netherlands Antillian guilder
 ANGLiCo                                   Air/Naval Gunfire Liaison Company
 ANL                                       Argonne National Laboratory
 ANM                                       Acoustic Noise Monitor
 ANOVA                                     ANalysis Of VAriance
 ANS                                       Applied and Natural Sciences
 ANSI                                      American National Standards Institute
-ANT                                       Netherlands Antilles (ISO 3166 trigram),Antigua and Barbuda (IOC trigram, but not ISO 3166 or FIFA)
+ANT                                       Netherlands Antilles
+ANT                                       Antigua and Barbuda
 ANTM
 ANTY                                      Acronyms, No Thank You
-ANWR                                      Arctic National Wildlife Refuge /ˈænwɑːr/
+ANWR                                      Arctic National Wildlife Refuge
 ANZ                                       Australia and New Zealand Banking Group
 ANZAC                                     Australian and New Zealand Army Corps
-AO                                        Angola (FIPS 10-4 country code; ISO 3166 digram)-Approach Officer (submarine)-Area of Operations
+AO                                        Angola
+AO                                        Approach Officer
+AO                                        Area of Operations
 AOA
 AOC                                       Air Operations Centre-Air Officer Commanding
 AOD                                       Adrenalin O.D. (punk rock band)
@@ -389,12 +429,17 @@ APOLLO                                    Apache Point Observatory Lunar Laser-r
 APP                                       Allied Procedural Publication
 APR                                       Annual Percentage Rate
 APS                                       Advanced Photo System (cf. APS-C, an image sensor format based on the size of the original APS film frame),American Physical Society,Antiphospholipid Antibody Syndrome,AQ[edit]
-AQ                                        AdventureQuest, American Samoa (FIPS 10-4 territory code),Antarctica (ISO 3166 digram), Automatic qualifier, a term used by U.S. sports media from 1998 to 2013 to refer to the six conferences whose champions automatically entered the now-defunct Bowl Championship Series of college football
+AQ                                        AdventureQuest
+AQ                                        American Samoa
+AQ                                        Antarctica
+AQ                                        Automatic qualifier
 AQIM                                      Al-Qaeda in the Islamic Maghreb
-ar                                        Arabic language (ISO 639-1 code)
+ar                                        Arabic language
 Ar                                        Argon
-AR                                        Argentina (FIPS 10-4 country code; ISO 3166 digram)-Arkansas (postal symbol)-Armour-Arunachal Pradesh (Indian state code)
-ara                                       Arabic language (ISO 639-2 code)
+AR                                        Argentina
+AR                                        Arkansas
+AR                                        Armour-Arunachal Pradesh
+ara                                       Arabic language
 ARAG                                      Advanced Research and Assessment Group
 ARB                                       Administrative Review Board
 ARBA                                      Army Review Boards Agency
@@ -402,30 +447,36 @@ ARC                                       Arc-second Raster Chart-Appalachian Re
 ARCA                                      Automobile Racing Club of America
 ARCENT                                    United States Army Central Command
 ARDA                                      Advanced Research and Development Activity (became DTO 2006)
-ARE                                       UK Admiralty Research Establishment (-1991)-United Arab Emirates (ISO 3166 trigram)
+ARE                                       UK Admiralty Research
+ARE                                       United Arab Emirates
 ARF                                       ASEAN Regional Forum
-arg                                       Aragonese language (ISO 639-2 code)
-ARG                                       Argentina (ISO 3166 trigram)
+arg                                       Aragonese language
+ARG                                       Argentina
 ARH                                       Armed Reconnaissance Helicopter
 ARI                                       Acute Respiratory Infection-U.S. Army Research Institute for the Behavioral and Social Sciences
 ARL                                       UK Admiralty Research Laboratory (1921-1977)-U.S. Army Research Laboratory-UIUC Aviation Research Laboratory
-ARM                                       Anti-Radiation Missile-Adjustable-rate mortgage-Armenia (ISO 3166 trigram)
+ARM                                       Anti-Radiation Missile-Adjustable-rate mortgage-Armenia
 ARNet                                     Acquisition Reform Network
 ARP                                       Address Resolution Protocol-Applied Research Programme
 ARPA                                      Advanced Research Projects Agency
 ARRC                                      ACE Rapid Reaction Corps
 ARRF                                      Allied Rapid Reaction Force
 ARRL                                      American Radio Relay League
-ARS                                       Agricultural Research Service-Argentine peso (ISO 4217 currency code)
+ARS                                       Agricultural Research Service-Argentine peso
 ARSC                                      Arctic Region Supercomputing Center
 ARSPACE                                   U.S. Army Space Command
 ART                                       Adaptive Resonance Theory-Anti-Retroviral Therapy
 ARTCC                                     Air Route Traffic Control Center
 ARWG                                      Army Research Working Group ("are-wig")
-as                                        Adult swim, Assamese language (ISO 639-1 code),Attosecond
+as                                        Adult swim
+as                                        Assamese language
+as                                        Attosecond
 aS                                        Attosiemens
 As                                        Arsenic
-AS                                        American Samoa (postal symbol; ISO 3166 digram),Australia (FIPS 10-4 country code),Assam / Asom (Indian state code)
+AS                                        American Samoa
+AS                                        Australia
+AS                                        Assam
+AS                                        Asom
 AS                                        ActionScript
 ASA                                       AcetylSalicylic Acid,American Standards Association,Army Security Agency,Atlantic Southeast Airlines
 ASAP                                      As Soon As Possible
@@ -434,7 +485,9 @@ ASB                                       Associated Student Body-Alternative Se
 asbl                                      association sans but lucratif (French "Non-profit organisation")
 ASBO                                      Antisocial Behavior Order
 ASCAP                                     American Society of Composers, Authors, and Publishers
-ASCC                                      Army Service Component Commander,Automatic Sequence Controlled Calculator,Air Standardization Coordinating Committee
+ASCC                                      Army Service Component Commander
+ASCC                                      Automatic Sequence Controlled Calculator
+ASCC                                      Air Standardization Coordinating Committee
 ASCIET                                    All Services Combat Identification Evaluation Team
 ASCII                                     American Standard Code for Information Interchange
 ASD                                       Assistant Secretary of Defense,Autism spectrum disorder,ASD(C3I)-(U.S.) (Command, Control, Communications, & Intelligence),ASD(FMP)-(U.S.) Assistant Secretary of Defense (Force Management Policy),ASD(HA)-(U.S.) Assistant Secretary of Defense (Health Affairs),ASD(ISA)-(U.S.) Assistant Secretary of Defense (International Security Affairs),ASD(ISP)-(U.S.) Assistant Secretary of Defense (International Security Policy),ASD(LA)-(U.S.) Assistant Secretary of Defense (Legislative Affairs),ASD(PA)-(U.S.) Assistant Secretary of Defense (Public Affairs),ASD(RA)-(U.S.) Assistant Secretary of Defense (Reserve Affairs),ASD(SO&HA)-(U.S.) Assistant Secretary of Defense (Special Operations & Humanitarian Assistance),ASD(SO/LIC)-(U.S.) (Special Operations & Low-Intensity Conflict),ASD(S&R)-(U.S.) Assistant Secretary of Defense (Strategy & Requirements),ASD(S&TR)-(U.S.) Assistant Secretary of Defense (Strategy & Threat Reduction)
@@ -447,8 +500,12 @@ ASICS                                     Anima sana in corpore sano (Latin, "A 
 ASIO                                      Australian Security Intelligence Organisation,Audio stream input output
 ASIP                                      Advanced System Improvement Program,Army Stationing and Installation Plan,Application-specific instruction-set processor
 ASL                                       Above Sea Level,American Sign Language (also known as Ameslan),"Age, Sex, Location?" (Internet slang)
-asm                                       Assamese language (ISO 639-2 code)
-ASM                                       Air-to-Surface Missile, American Samoa (ISO 3166 trigram), American Society for Metals,American Society for Microbiology,Association Sportive Montferrandaise (French, "Clermont-Ferrand Sporting Association"), as in ASM Clermont Auvergne
+asm                                       Assamese language
+ASM                                       Air-to-Surface Missile
+ASM                                       American Samoa
+ASM                                       American Society for Metals
+ASM                                       American Society for Microbiology
+ASM                                       Association Sportive Montferrandaise
 ASMB                                      American Society for Matrix Biology,Adult Swim Message Board
 ASME                                      American Society of Mechanical Engineers,American Society of Magazine ors
 ASMP                                      Air-Sol Moyenne Portée missile (French "Medium-range air to surface"), Asymmetric multiprocessing
@@ -480,12 +537,12 @@ ATACMS                                    Army TACtical Missile System
 ATAPI                                     Advanced Technology Attachment Packet Interface
 ATAS                                      Air-To-Air Stinger (missile)
 ATAT                                      Aiken Tactical Airsoft Team / Star Wars vehicle
-ATB                                       Active Time Battle-British Antarctic Territory (ISO 3166 trigram; merged with AQ in 1979)
+ATB                                       Active Time Battle-British Antarctic Territory
 ATC                                       Air Traffic Control-Air Training Corps-U.S. Air Transport Command (1942-1948)-Athletic Trainer, Certified (www.nata.org)
 ATCCIS                                    Army Tactical Command and Control Information System
 ATESS                                     Aerospace and Telecommunications Engineering Support Squadron
 ATF                                       French Southern Territories (ISO 3166 trigram)-(U.S.) Bureau of Alcohol, Tobacco, Firearms and Explosives (from its previous name, which did not include "Explosives")
-ATG                                       Antigua and Barbuda (ISO 3166 and FIFA trigram)
+ATG                                       Antigua and Barbuda
 ATGM                                      Anti-Tank Guided Missile
 ATGW                                      Anti-Tank Guided Weapon
 ATI                                       Allied Telesyn International, Inc.-Array Technologies Incorporated. (ATI Technologies)
@@ -494,7 +551,7 @@ ATK                                       Attack
 ATL                                       Atlanta, Georgia, the largest city and capital of Georgia
 ATLAS                                     All-Terrain Lifter Army System-Assessment Tool for LAnd Systems
 ATM                                       Automated Teller Machine-Asynchronous Transfer Mode-At The Moment
-ATN                                       Dronning Maud Land (ISO 3166 trigram; merged with AQ in 1983)
+ATN                                       Dronning Maud Land
 ATO                                       Air Tasking Order-Australian Taxation Office
 ATP                                       Adenosine TriPhosphate-Allied Tactical Publication-Ammunition Transfer Point
 ATSD                                      Assistant Secretary of Defense
@@ -504,21 +561,21 @@ ATWA                                      Air, Trees, Water, Animals
 Au                                        Gold (Latin Aurum)
 AU                                        African Union (was OAU before 2000)-
 AUC                                       Ab Urbe Condita / Anno Urbis Conditae (Latin "from the founding of the city" / "in the year since the founding of the city") (of Rome)-Area Under the Curve (concentration time curve; medicine)
-AUD                                       Australian dollar (ISO 4217 currency code)
-AUS                                       Australia (ISO 3166 trigram)
+AUD                                       Australian dollar
+AUS                                       Australia
 AUSCANNZUKUS                              Australia, Canada, New Zealand, United Kingdom, United States (security designation)
 Auslan                                    Australian Sign Language
-AUT                                       Austria (ISO 3166 trigram)
+AUT                                       Austria
 AUTL                                      Army Universal Task List
-av                                        Avar language (ISO 639-1 code)
+av                                        Avar language
 aV                                        Attovolt
 Av                                        Aperture value (photographic mode)
 AV                                        Anguilla (FIPS 10-4 territory code), Audio-Visual, Aviation
-ava                                       Avar language (ISO 639-2 code)
+ava                                       Avar language
 AVA                                       American Viticultural Area
 AVB                                       Audio Video Bridging
 AVDLR                                     Aviation Depot Level Repair
-ave                                       Avestan language (ISO 639-2 code)
+ave                                       Avestan language
 AVGP                                      Armoured Vehicle, General Purpose
 AVI                                       Audio Video Interleave
 AVIM                                      Aviation Intermediate Maintenance
@@ -532,41 +589,62 @@ AVTB                                      Armoured Vehicle Test Bed, Aviation Te
 AVUM                                      Aviation Unit Maintenance
 AVVO                                      Acute Vaginal Venereal Outbreak
 aW                                        Attowatt
-AW                                        Aruba (ISO 3166 digram)
+AW                                        Aruba
 AWA                                       American Wrestling Association
 AWACS                                     Airborne Warning And Control System
 AWC                                       Air Warfare Centre
 AWD                                       many, including All Wheel Drive; see entry
 AWE                                       (i/a) Advanced Warfighting Experiment
-AWG                                       Aruban guilder (ISO 4217 currency code)
+AWG                                       Aruban guilder
 AWOL                                      Absent Without Official Leave / Absent WithOut Leave (military jargon)
 AWP                                       Awaiting Parts (SM&R code)
 AWSIM                                     Air Warfare SIMulation
 AWST                                      Australian Western Standard Time
 AWW                                       Above Water Warfare
-AX                                        Åland Islands (ISO 3166 digram)
+AX                                        Åland Islands
 AXP                                       Ambulance eXchange Point
-ay                                        Aymara language (ISO 639-1 code)
+ay                                        Aymara language
 AY                                        Antarctica (FIPS 10-4 territory code)
 AYBABTU                                   All Your Base Are Belong To Us
-aym                                       Aymara language (ISO 639-2 code)
+aym                                       Aymara language
 AYU                                       As Yet Unknown
-az                                        Azerbaijani language (ISO 639-1 code)
-AZ                                        Arizona (postal symbol),Azerbaijan (ISO 3166 digram), Alkmaar Zaanstreek (Dutch football club)
-aze                                       Azerbaijani language (ISO 639-2 code)
-AZE                                       Azerbaijan (ISO 3166 trigram)
-AZN                                       Azerbaijani manat (ISO 4217 currency code)
+az                                        Azerbaijani language
+AZ                                        Arizona
+AZ                                        Azerbaijan
+AZ                                        Alkmaar Zaanstreek
+aze                                       Azerbaijani language
+AZE                                       Azerbaijan
+AZN                                       Azerbaijani manat
 AZUR                                      Actions en zone urbaine (French, Urban Operations)
 B10                                       Ben 10
 B2B                                       Business-to-business electronic commerce
 B2C                                       Business-to-consumer electronic commerce
 B2E                                       Business-to-employee electronic commerce
 B2M                                       Business to many
-BAR                                       Barbados (IOC trigram, but not FIFA or ISO 3166), British American Racing,Browning Automatic Rifle,Buy-American Restrictions,BARD -Binational Agricultural Research and Development fund (between the US and Israel),BARDA -Biomedical Advanced Research and Development Authority,BART -Bay Area Rapid Transit,BAS -Battalion Aid Station,BASE -Building, Antenna, Span, Earth (parachute from),BASF -Badische Anilin und Soda Fabrik (Baden Aniline and Soda Factory, a German chemicals company),BASIC -Beginner's All-purpose Symbolic Instruction Code (acronym was added later, originally it was simply Basic),BAT - Basic Aid Training,BATF -U.S. Bureau of Alcohol, Tobacco, and Firearms,BATS -Behavior Analysis Training System -Bradley Advanced Training System,BATTeRS -Bisei Asteroid Tracking Telescope for Rapid Survey,BB[edit]
-BB                                        Barbados (ISO 3166 digram; FIPS 10-4 country code), Boys' Brigade (Christian youth organization),Brigitte Bardot (actress),Bumblebee
+BAR                                       Barbados (IOC trigram, but not FIFA or ISO 3166),
+BAR                                       British American Racing
+BAR                                       Browning Automatic Rifle,
+BAR                                       Buy-American Restrictions,
+BAR                                       BARD -Binational Agricultural Research and Development fund (between the US and Israel),
+BARDA                                     Biomedical Advanced Research and Development Authority
+BART                                      Bay Area Rapid Transit
+BASE                                      Building, Antenna, Span, Earth
+BASF                                      Badische Anilin und Soda Fabrik
+BASIC                                     Beginner's All-purpose Symbolic Instruction Code
+BAS                                       Battalion Aid Station
+BATF                                      U.S. Bureau of Alcohol, Tobacco, and Firearms
+BATS                                      Bradley Advanced Training System
+BATS                                      Behavior Analysis Training System
+BATTeRS                                   Bisei Asteroid Tracking Telescope for Rapid Survey
+BAT                                       Basic Aid Training
+BB                                        Barbados
+BB                                        Boys' Brigade
+BB                                        Brigitte Bardot
+BB                                        Bumblebee
 BBB                                       Better Business Bureau,Blood-brain barrier
 BBC                                       Breeding Bird Census,British Broadcasting Corporation, Bumper to Back of Cab (trucking measurement)
-BBD                                       Barbadian dollar (ISO 4217 currency code), Bowel Bladder Dysfunction
+BBD                                       Barbadian dollar
+BBD                                       Bowel Bladder Dysfunction
 BBL                                       Be Back Later,Bird Banding Laboratory,British Basketball League,BBN -Bolt, Beranek and Newman,BBQ -Barbecue[1]
 BBS                                       Breeding Bird Survey (North America),Brigade/Battalion Battle Simulation,Bulletin Board System,BBSRC -U.K. Biotechnology and Biological Sciences Research Council,BBVA -Banco Bilbao Vizcaya Argentaria (Spanish bank)
 BBYO                                      B'nai B'rith Youth Organization
@@ -5822,31 +5900,32 @@ XNS                                       Xerox Network Systems-Extensible Name 
 XNU                                       X is Not Unix
 XO                                        Χριστιανός Ορθόδοξος (Xristianos Orthodoksos, Greek for "Eastern Orthodoxy")-eXecutive Officer-eXtra Old (brandy grade)
 XOF                                       BCÉAO (Banque centrale des états de l'Afrique de l'Ouest) West African CFA (Communauté financière d'Afrique) franc (ISO 4217 currency code)
-XP                                        eXperience Point (role-playing games)
-XPD                                       Palladium Troy ounce (ISO 4217 currency code)
-XPF                                       CFP franc (ISO 4217 currency code)
-XPT                                       Platinum Troy ounce (ISO 4217 currency code)
+XP                                        eXperience Point
+XPD                                       Palladium Troy ounce
+XPF                                       CFP franc
+XPT                                       Platinum Troy ounce
 XQJ                                       XQuery API for Java™
-XQP                                       IATA code for Quepos La Managua Airport
-XQU                                       IATA code for Qualicum Beach Airport
+XQP                                       Quepos La Managua Airport
+XQU                                       Qualicum Beach Airport
 XRML                                      eXtensible Rights Markup Language
 XRP                                       a cryptocurrency
 XS                                        Xiaolin Showdown
 XSL                                       eXtensible Style Language
 XTMH                                      eXtreme Technology Multiprocessor Hyperlanguage
 XUL                                       XML User Interface Language
-XV                                        Fifteen (in Roman numerals)
-XVA                                       an X-Value Adjustment (in finance)
-XVI                                       Sixteen (in Roman numerals)
-XVII                                      Seventeen (in Roman numerals)
-XVIII                                     Eighteen (in Roman numerals)
-XWB                                       (Airbus A350) "Extra Wide Body"
+XV                                        Fifteen
+XVA                                       X-Value Adjustment
+XVI                                       Sixteen (
+XVII                                      Seventeen
+XVIII                                     Eighteen
+XWB                                       Extra Wide Body
 XWF                                       Xcitement Wrestling Federation
 XWM                                       X window manager
 XWN                                       eXtended WordNet
 XWS                                       X Window System
-XX                                        Twenty (in Roman numerals)
-XXX                                       Hardcore pornography (film rating)-Thirty (in Roman numerals)
+XX                                        Twenty
+XXX                                       Hardcore pornography
+XXX                                       thirty
 XYA                                       IATA code for Yandina Airport
 Xyl                                       Xylobium
 XZA                                       IATA code for Zabré Airport
@@ -5863,13 +5942,14 @@ YAC                                       Youth-Adult Committee
 YAFLA                                     Yet Another Five Letter Abbreviation
 YAP                                       Young Aspiring Professional
 Yb                                        Ytterbium
-YB                                        Youcef Benzouada (Southern Algerian name)
+YB                                        Youcef Benzouada
 yC                                        Yoctocoulomb
 YC                                        Yottacoulomb
-YD                                        People's Democratic Republic of Yemen (ISO 3166 digram, obsolete 1990)
-YDS                                       Yosemite Decimal System (climbing)
-YE                                        Yemen (ISO 3166 digram)
-YEM                                       Yemen (ISO 3166 trigram)-Manitowaning/Manitoulin East Municipal Airport IATA airport code
+YD                                        People's Democratic Republic of Yemen
+YDS                                       Yosemite Decimal System
+YE                                        Yemen
+YEM                                       Yemen
+YEM                                       Manitoulin East Municipal Airport
 YER                                       Yemeni rial (ISO 4217 currency code)
 yF                                        Yoctofarad
 YF                                        Yottafarad
@@ -5881,75 +5961,84 @@ Ygo                                       Yu-Gi-Oh!
 yH                                        Yoctohenry
 YH                                        Yottahenry
 YHBT                                      You Have Been Trolled
-YHIH1                                     You Heard It Here First (lowercase: yhih1, pronounced yi-hi)
+YHIH1                                     You Heard It Here First
 YHII                                      You Have It Inside
 YHS                                       Ya Hoor sur!
-yi                                        Yiddish language (ISO 639-1 code)
+yi                                        Yiddish language
 Yi                                        Yobi
-YI                                        Serbia and Montenegro (deprecated FIPS 10-4 country code, now RB (Serbia) and MJ (Montenegro))
-yid                                       Yiddish language (ISO 639-2 code)
+YI                                        Serbia and Montenegro
+yid                                       Yiddish language
 Yippie                                    Youth International Party + suffix
 yJ                                        Yoctojoule
 YJ                                        Yottajoule
 yK                                        Yoctokelvin
 YK                                        Yottakelvin
-YKYFCW                                    You know you're from Christchurch when (post-earthquake joke)
+YKYFCW                                    You know you're from Christchurch when
 yL                                        Yoctolitre
 YL                                        Yottalitre
 ym                                        Yoctometre
 Ym                                        Yottametre
-YM                                        Yemen (FIPS 10-4 country code)-Your Magazine (originally Young Miss, later Young & Modern)
+YM                                        Yemen
+YM                                        Your Magazine
+YM                                        Young & Modern
 YMCA                                      Young Men's Christian Association
-YMD                                       People's Democratic Republic of Yemen (ISO 3166 trigram, obsolete 1990)
+YMD                                       People's Democratic Republic of Yemen
 YMMD                                      You Make My Day
-YMMV                                      Your Mileage May Vary (adapted from EPA's automobile mileage estimates, used as an idiom to convey "results may vary"
+YMMV                                      Your Mileage May Vary
 yN                                        Yoctonewton
 YN                                        Yottanewton
-yo                                        Yoruba language (ISO 639-1 code)
-YO                                        former Yugoslavia (NATO country code, obsolete 1993)
+yo                                        Yoruba language
+YO                                        former Yugoslavia
 YOLO                                      You Only Live Once
-yor                                       Yoruba language (ISO 639-2 code)
-YPA                                       Yards per Pass Attempt (football statistic)
-YPG                                       Yekîneyên Parastina Gel (Kurdish, "People's Protection Units" or "People's Defense Units")
+yor                                       Yoruba language
+YPA                                       Yards per Pass Attempt
+YPG                                       Yekîneyên Parastina Gel
+YPG                                       People's Protection Units
+YPG                                       People's Defense Units
 YPIO                                      Your Problem Is Obvious
 YPO                                       Young Presidents' Organization
-YRR                                       "Young, Restless, and Reformed", an alternative name for the New Calvinist movement
+YRR                                       Young, Restless, and Reformed
 ys                                        Yoctosecond
 yS                                        Yoctosiemens
 Ys                                        Yottasecond
 YS                                        Yottasiemens
-YSA                                       Young Single Adult, a designation used by the LDS Church for single adults under 30,Young Socialist Alliance,Youth Service America
+YSA                                       Young Single Adult,
+YSA                                       Young Socialist Alliance
+YSA                                       Youth Service America
 YSI                                       Young Scots for Independence
 yT                                        Yoctotesla
-YT                                        Mayotte (ISO 3166 digram)-Yottatesla-Yukon Territory (postal symbol)
+YT                                        Mayotte
 YTD                                       Year-To-Date
 YTM                                       Yield to Maturity
 YTS                                       Youth Training Scheme
 YTT                                       Yoshi Topsy-Turvy
-YU                                        York University-former Yugoslavia (ISO 3166 digram, obsolete 2003)
-YUG                                       former Yugoslavia (ISO 3166 trigram, obsolete 2003)
+YU                                        York University-former Yugoslavia
+YUG                                       former Yugoslavia
 Yuppie                                    Young Urban Professional + suffix
 yV                                        Yoctovolt
 YV                                        Yottavolt
 yW                                        Yoctowatt
 YW                                        Yottawatt
 YWCA                                      Young Women's Christian Association
-YWMV                                      Your Wallet May Vary (to convey "our budgets are different as far as what is affordable / justifiable")
+YWMV                                      Your Wallet May Vary
 YYH                                       YuYu Hakusho
 YYK                                       Yeah you know
 z                                         Zepto
 Z                                         Zetta
-za                                        Zhuang languages (ISO 639-1 code)
+za                                        Zhuang languages
 zA                                        Zeptoampere
-ZA                                        South Africa (ISO 3166 digram)-Zambia (FIPS 10-4 country code)-Zettaampere
-ZAF                                       South Africa (ISO 3166 trigram)
+ZA                                        South Africa
+ZA                                        Zambia
+ZA                                        Zettaampere
+ZAF                                       South Africa
 ZAMS                                      Zero age main sequence
-ZAR                                       South African rand (ISO 4217 currency code)-Zaire (ISO 3166 trigram, obsolete 1997)
-ZAS                                       (i/a) Zylinder Abschaltung System
+ZAR                                       South African rand
+ZAR                                       Zaire
+ZAS                                       Zylinder Abschaltung System
 ZBT                                       Zero-Balance Transfer (accounting)
 zC                                        Zeptocoulomb
 ZC                                        Zettacoulomb
-ZCM                                       (n) ZENworks Configuration Management
+ZCM                                       ZENworks Configuration Management
 ZCMK                                      Zone Control Master Key
 ZCU                                       Zimbabwe Cricket Union
 ZEBRA                                     Zebra
@@ -5957,14 +6046,14 @@ zF                                        Zeptofarad
 ZF                                        Zettafarad
 zg                                        Zeptogram
 Zg                                        Zettagram
-zh                                        Chinese language (ISO 639-1 code)
+zh                                        Chinese language
 zH                                        Zeptohenry
 ZH                                        Zettahenry
-zha                                       Zhuang languages (ISO 639-2 code)
-zho                                       Chinese language (ISO 639-2 code)
+zha                                       Zhuang languages
+zho                                       Chinese language
 Zi                                        Zebi
-ZI                                        Zimbabwe (FIPS 10-4 country code)
-ZIF                                       Zero Insertion Force (The device on a)
+ZI                                        Zimbabwe
+ZIF                                       Zero Insertion Force
 ZIP                                       Zone Improvement Plan code
 ZIRP                                      Zero interest-rate policy
 zJ                                        Zeptojoule
@@ -5975,28 +6064,29 @@ zL                                        Zeptolitre
 ZL                                        Zettalitre
 zm                                        Zeptometre
 Zm                                        Zettametre
-ZM                                        Zambia (ISO 3166 digram)
-ZMB                                       Zambia (ISO 3166 trigram)
-ZMK                                       Zambian kwacha (ISO 4217 currency code)
+ZM                                        Zambia
+ZMB                                       Zambia
+ZMK                                       Zambian kwacha
 zN                                        Zeptonewton
 Zn                                        Zinc
 ZN                                        Zettanewton
 ZOPFAN                                    Zone of Peace, Freedom And Neutrality
 Zr                                        Zirconium
-ZR                                        Zaire (ISO 3166 digram; obsolete 1997)
+ZR                                        Zaire
 zs                                        Zeptosecond
 Zs                                        Zettasecond
 ZS                                        Zettasiemens
+ZT                                        Yottatesla-Yukon Territory
 zT                                        Zeptotesla
 ZT                                        Zettatesla
-zu                                        Zulu language (ISO 639-1 code)
+zu                                        Zulu language
 ZUG                                       Z User Group
-ZUI                                       Zooming User Interface ("zoo-wee")
-zul                                       Zulu language (ISO 639-2 code)
+ZUI                                       Zooming User Interface
+zul                                       Zulu language
 zV                                        Zeptovolt
 ZV                                        Zettavolt
 zW                                        Zeptowatt
-ZW                                        Zettawatt-Zimbabwe (ISO 3166 digram)
-ZWD                                       Zimbabwe dollar (ISO 4217 currency code)
-ZWE                                       Zimbabwe (ISO 3166 trigram)
-ZZZ                                       to be tired (internet slang)
+ZW                                        Zettawatt-Zimbabwe
+ZWD                                       Zimbabwe dollar
+ZWE                                       Zimbabwe
+ZZZ                                       to be tired
