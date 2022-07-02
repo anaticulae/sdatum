@@ -18,7 +18,7 @@ import sdata
 def lookup(item):
     """\
     >>> lookup('eu')
-    ['Europäisch Union']
+    ['Europäisch Union', 'Basque language', 'Europium', 'Europa Island']
     >>> lookup('this is no abbrev') is None
     True
     """
@@ -33,7 +33,7 @@ def lookup(item):
 @functools.lru_cache(maxsize=1)
 def loadit() -> dict:
     group = collections.defaultdict(list)
-    for fname in 'abbrev abbrev_ger'.split():
+    for fname in 'abbrev abbrev_ger abbrev_more'.split():
         path = utila.join(sdata.ROOT, f'sdata/dicts/{fname}.dict')
         for line in utila.file_read(path).splitlines():
             line = line.strip()
