@@ -32,19 +32,24 @@ def lookup(item):
 
 @functools.lru_cache(maxsize=1)
 def loadit() -> dict:
-    path = utila.join(sdata.ROOT, 'sdata/dicts/abbrev.dict')
     group = collections.defaultdict(list)
-    for line in utila.file_read(path).splitlines():
-        line = line.strip()
-        if not line:
-            continue
-        try:
-            abbrev, text = line.split(maxsplit=1)
-            abbrev = abbrev.lower()
-        except ValueError:
-            # add single item
-            abbrev = line.lower()
-            text = ''
-        group[abbrev].append(text)
-    result = dict(group)
+    for fname in 'abbrev abbrev_ger'.split():
+        path = utila.join(sdata.ROOT, f'sdata/dicts/{fname}.dict')
+        for line in utila.file_read(path).splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                abbrev, text = line.split(maxsplit=1)
+                abbrev = abbrev.lower()
+            except ValueError:
+                # add single item
+                abbrev = line.lower()
+                text = ''
+            group[abbrev].append(text)
+    # avoid duplications
+    result = {
+        key: [item for item in utila.make_unique(value) if item
+             ] for key, value in group.items()
+    }
     return result
