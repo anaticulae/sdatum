@@ -1498,6 +1498,7 @@ EM
 em.
 EMRK
 EMS
+EMS                                                 ElektroMuskelStimulation
 EMV
 EMVG
 EN
@@ -2643,6 +2644,7 @@ MA.
 ma.
 MAB
 MAD                                                 Militärischer Abschirmdienst
+MAD                                                 mittlerer arterieller Druck
 männl.
 Mag.
 Mag. rer. nat.
@@ -3653,7 +3655,8 @@ SQL
 SR                                                  Saarlädischer Rundfunk
 Sr.
 SRT
-SS
+SS                                                  Schutzstaffel
+SS                                                  Sommersemester
 SSC
 SSD
 SSO                                                 Südsüdost
@@ -4214,7 +4217,7 @@ WW
 Wwe.
 WWF
 WWU
-www
+www                                                 world wide web
 Wz                                                  Warenzeichen
 Wz.
 WZG
