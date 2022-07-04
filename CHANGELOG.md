@@ -2,6 +2,15 @@
 
 Every noteable change is logged here.
 
+## v0.7.1
+
+### Feature
+
+* add abbrev from bachelor037 (93e839f5d418)
+* improve abbreviations (cf0e0fcfe263)
+* connect more dict (c0c534289ee3)
+* add more dict (2bcb7a2f0764)
+
 ## v0.7.0
 
 ### Feature
