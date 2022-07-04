@@ -752,7 +752,7 @@ BPatGE
 BPersVG
 BPG
 BPjM
-bpm
+bpm                                                 Schläge pro Minute
 BPOL
 BPOLAK
 BPolBG
@@ -3556,7 +3556,7 @@ SchwG
 SCNR
 SD
 SDAP
-SdK
+SdK                                                 Software Development Kit
 SDP
 Sdp.
 SEC
@@ -3565,6 +3565,7 @@ SED                                                 Sozialistiche Einheitspartei
 SeeAufG
 SeefiG
 sek.
+sem                                                 Standardfehler des Mittelwerts
 sem.
 semit.
 sen.
@@ -3573,7 +3574,7 @@ Sept.
 Ser
 serb.
 serbokroat.
-SEV
+SEV                                                 Schienenersatzverkehr
 SG
 Sg.
 SGB
@@ -3753,7 +3754,7 @@ SZR
 T-Rex
 T-SQL
 TA
-Tab.
+Tab.                                                Tabelle
 TabakStG
 TabakStV
 Tabl.
@@ -4088,7 +4089,7 @@ VReformG
 VReformGÄndG
 VRS
 vrt.
-vs.
+vs.                                                 versus
 VSG
 vsl.
 VStG
@@ -4251,7 +4252,6 @@ z. F.
 z. T.
 z. Z.
 z. Zt.
-z.B.
 z.B.                                                zum Beispiel
 z.Hd.                                               zu Händen, zu Handen
 z.T.                                                zum Teil

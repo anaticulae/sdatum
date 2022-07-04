@@ -384,6 +384,7 @@ ANGLiCo                                   Air/Naval Gunfire Liaison Company
 ANL                                       Argonne National Laboratory
 ANM                                       Acoustic Noise Monitor
 ANOVA                                     ANalysis Of VAriance
+ANOVA                                     Varianzanalyse
 ANS                                       Applied and Natural Sciences
 ANSI                                      American National Standards Institute
 ANT                                       Netherlands Antilles
@@ -671,8 +672,14 @@ BOI                                       Balance Of Investment,Basis Of Issue,B
 BOM                                       Base Object Model,Bill Of Materials,Block of the Month quilting term,Business opportunity meeting,BOP -Balance of Payments,BOPB -Biarritz Olympique Pays Basque (the complete name of the rugby club),BOPD -Barrel of Oil Per Day
 BOQ                                       Bill Of Quotations,Bachelor Officers' Quarters,Bank Of Queensland,bos -Bosnian language (ISO 639-2 code),BOS -Battlefield Operating System
 BOT                                       Balance of Trade, Botswana (IOC and FIFA trigram, but not ISO 3166), Build Operate Transfer, Bank of Thailand,BP[edit]
-BP                                        Battle Position,British Petroleum (today, BP does not officially stand for anything), Solomon Islands (FIPS 10-4 country code; from British Protectorate of the Solomon Islands),Bp -Bishop,BPD -Bipolar Personality Disorder,BPM -Beats Per Minute,BPMo -Business Process Mobility
+BP                                        Battle Position
+BP                                        British Petroleum
+BP                                        Solomon Islands
+BPD                                       Bipolar Personality Disorder
+BPMo                                      Business Process Mobility
+BPM                                       Beats Per Minute
 BPV                                       Battlefield Planning Visualization,Bovine papillomavirus,BQ[edit]
+Bp                                        Bishop
 BQ                                        British Antarctic Territory (former ISO 3166 digram; merged with AQ in 1979),Caribbean Netherlands (current ISO 3166 digram; based on the entity's alternate name of Bonaire, Sint Eustatius and Saba),Navassa Island (FIPS 10-4 territory code),BR[edit],br -Breton language (ISO 639-1 code),Br -Bromine
 BR                                        Brazil (ISO 3166 digram; FIPS 10-4 country code) -Bihar (Indian state code), British Rail,Break Ranks (marching band term),BRA -Brazil (ISO 3166 trigram),BRAG -Bicycle Ride Across Georgia,BRASS -Breathe, Relax, Aim, Sight, Squeeze (Acronym for using a rifle)
 BRB                                       Barbados (ISO 3166 trigram), "Be Right Back" (Internet chat abbreviation),BRDM -Boyevaya Razvedyvatelnaya Dosornaya Mashina (Russian Боевая Разведывательная Дозорная Машина, "Combat Reconnaissance Patrol Vehicle") †[2],bre -Breton language (ISO 639-2 code),BRFSS -Behavioral Risk Factor Surveillance System ("burf-us", a CDC health survey covering the U.S. and its territories),BRI -Bathroom ers Institute (publishers of series of "Uncle John's Bathroom ers" books),BRIC -Brazil, Russia, India and China,BRICS -Brazil, Russia, India, China and South Africa,BRIMS -Behavior Representation In Modeling and Simulation (conference),BRL -Brazilian real (ISO 4217 currency code),BRM -Boyevaya Razvedyvatelnaya Mashina (Russian Боевая Разведывательная Машина, "Combat Reconnaissance Vehicle") †[2]
@@ -4407,6 +4414,8 @@ PETE                                      PolyEthyleneTErephthalate
 PETP                                      PolyEthyleneTerePhthalate
 pF                                        picofarad
 PF                                        French Polynesia (ISO 3166 digram),petafarad, Phenol Formaldehyde (resin),Power forward, a player position in Australian rules football, basketball, and ice hockey
+PFC                                       präfrontaler Cortex
+PFC                                       preFrontal Cortex
 PFD                                       Permanent Fund Dividend = personal flotation device
 PFE                                       Permanent Forest Estate
 PFIY                                      Please Fix it Yourself ("pee-fiy")
@@ -4934,8 +4943,12 @@ SAD                                       Safford Regional Airport (IATA code), 
 SADL                                      Situation Awareness Data Link (“saddle”),Structural Architecture Description Language
 SAE                                       Society of Automotive Engineers[1],Stamped addressed envelope,SAFER —  Steel And Foam Energy Reduction,SAFETY —  Stopping Adults Facilitating the Exploitation of Today's Youth,SAFICT —  Software Agents as Facilitators of Interoperability in Collective Training,sag —  Sango language (ISO 639-2 code),SAG —  Screen Actors Guild,SAGAT —  Situation Awareness Global Assessment Technique,SAGE —  Semi-Automatic Ground Environment (simulation),SAHB —  Sensational Alex Harvey Band,SAIC —  Science Applications International Corporation
 SALT                                      Save A Life Today (SALT) Alert; Emergency Contact System, Southern African Large Telescope,Strategic Arms Limitation s
-SAM                                       Sequential-Access Memory,Sociedad Aeronáutica de Medellín,Surface-to-Air Missile
-Sambo                                     (p/a) Samooborona bez oruzhiya (Russian: "Самооборона без оружия", literally "self-defense without weapons")
+SAM                                       Sequential-Access Memory
+SAM                                       Sociedad Aeronáutica de Medellín
+SAM                                       Surface-to-Air Missile
+SAM                                       Self-Assessment Manikin
+Sambo                                     Samooborona bez oruzhiya
+Sambo                                     self-defense without weapons
 san                                       Sanskrit language (ISO 639-2 code), Storage Area Network
 SAR                                       Saudi riyal (ISO 4217 currency code), Search And Rescue,Special Administrative Region,Synthetic Aperture Radar
 SARA                                      Southeastern Association for Research in Astronomy,Scientific Atlanta Resident Application,Scottish Amateur Rowing Association,Southern African Railway Association,State Administration for Religious Affairs,SARP —  Search And Rescue Processor,SARR — (i/a) Search And Rescue Repeater,SARS —  Severe Acute Respiratory Syndrome
@@ -4963,8 +4976,11 @@ SDXC                                      Secure Digital eXtended Capacity
 SE                                        Seychelles (FIPS 10-4 country code), Societas Europaea (form of business organization in the EU),South-east, Sweden (ISO 3166 digram), Synthetic Environment,System Engineering,SEAD —  Suppression of Enemy Air Defence,SEADI —  Senior Executioner of Approved Driving Instructors,SEAFDEC —  Southeast Asian Fisheries Development Center,SEAL —  SEa-Air-Land,SEAT —  Sociedad Española de Automóviles de Turismo (Spanish for "Spanish Touring Car Company"),SEATO —  Southeast Asia Treaty Organization,SeaWiFS —  Sea-Viewing Wide Field of View Sensor (satellite instrument)
 SEC                                       U.S. Securities and Exchange Commission, Security,Southeastern Conference
 SECaaS                                    Security-as-a-Service
-SEM                                       (i/a) Sensor Employment Manager,Switch to Email Mode, i.e. stop texting as it is more disruptive by making a sound or vibrating and email instead, for a given time
-SEN                                       Senegal (ISO 3166 trigram), Small Extension Node
+SEM                                       Sensor Employment Manager
+SEM                                       Switch to Email Mode
+SEM                                       standard error of mean
+SEN                                       Senegal
+SEN                                       Small Extension Node
 SEP                                       Somebody Else’s Problem,Spherical Error Probable,System Enhancement Package,System Engineering Plan,SEPTA —  Southeastern Pennsylvania Rapid-Transit Authority,SERE —  Survival, Evasion, Resistance and Escape,SESSPE —  Submarine Escape and Surface Survival Personnel Equipment,SET —  Staphylococcal EnteroToxin,SETI —  Search for ExtraTerrestrial Intelligence,SETAC —  Society for Environmental Toxicology and Chemistry
 SEU                                       Single Event Upset (solid state physics),Slightly Enriched Uranium,Special Evidence Unit,SF[edit]
 SF                                        Fleet Submarine (retired US Navy hull classification), San Francisco,Science fiction, South Africa (FIPS 10-4 country code), Speculative fiction,Special Forces
