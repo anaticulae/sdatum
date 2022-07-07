@@ -2,6 +2,13 @@
 
 Every noteable change is logged here.
 
+## v0.7.2
+
+### Fix
+
+* cleanup name list (d17e21a18d2f)
+* update table (45c998110ccc)
+
 ## v0.7.1
 
 ### Feature
