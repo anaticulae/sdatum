@@ -2,6 +2,12 @@
 
 Every noteable change is logged here.
 
+## v0.7.3
+
+### Fix
+
+* cleanup list (b5e9fad3375b)
+
 ## v0.7.2
 
 ### Fix
