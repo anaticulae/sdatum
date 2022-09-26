@@ -2,6 +2,13 @@
 
 Every noteable change is logged here.
 
+## v0.7.4 (2022-09-26)
+
+### Chore
+
+* add Jenkinsfile (09c5e4fe0e30)
+* upgrade requirements.txt (6c4e26509bde)
+
 ## v0.7.3
 
 ### Fix
