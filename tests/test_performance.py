@@ -10,7 +10,7 @@
 import pytest
 import utilo
 
-import sdata
+import sdatum
 
 NAMES = utilo.splitlines("""
 Bernard Putz
@@ -47,7 +47,7 @@ Romuald Seifert
 def test_name(failure):
     for name in NAMES:
         name = scramble(name, failure=failure)
-        assert sdata.isname(name), name
+        assert sdatum.isname(name), name
 
 
 def scramble(text: str, failure: int = 1, seed: float = 0.5) -> str:

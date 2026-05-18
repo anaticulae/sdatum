@@ -12,7 +12,7 @@ import functools
 
 import utilo
 
-import sdata
+import sdatum
 
 
 def lookup(item):
@@ -34,7 +34,7 @@ def lookup(item):
 def loadit() -> dict:
     group = collections.defaultdict(list)
     for fname in 'abbrev abbrev_ger abbrev_more'.split():
-        path = utilo.join(sdata.ROOT, f'sdata/dicts/{fname}.dict')
+        path = utilo.join(sdatum.ROOT, f'sdatum/dicts/{fname}.dict')
         for line in utilo.file_read(path).splitlines():
             line = line.strip()
             if not line:

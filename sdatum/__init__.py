@@ -9,17 +9,17 @@
 
 import os
 
-from sdata.abbreviation import lookup as abbrev
-from sdata.check import iscity
-from sdata.check import isfirstname
-from sdata.check import isinstitution
-from sdata.check import islastname
-from sdata.check import isname
-from sdata.check import ispublisher
-from sdata.sophisticated import rate_city
-from sdata.sophisticated import rate_institution
-from sdata.sophisticated import rate_name
-from sdata.sophisticated import rate_publisher
+from sdatum.abbreviation import lookup as abbrev
+from sdatum.check import iscity
+from sdatum.check import isfirstname
+from sdatum.check import isinstitution
+from sdatum.check import islastname
+from sdatum.check import isname
+from sdatum.check import ispublisher
+from sdatum.sophisticated import rate_city
+from sdatum.sophisticated import rate_institution
+from sdatum.sophisticated import rate_name
+from sdatum.sophisticated import rate_publisher
 
 __version__ = '0.7.4'
 

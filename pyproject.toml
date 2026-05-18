@@ -6,7 +6,7 @@ requires = [
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sdata"
+name = "sdatum"
 version = "0.7.4"
 description = ""
 requires-python = ">=3.12"
@@ -35,8 +35,8 @@ content-type = "text/markdown"
 dev = []
 
 [project.urls]
-Homepage = "https://github.com/anaticulae/sdata"
-Repository = "https://github.com/anaticulae/sdata"
+Homepage = "https://github.com/anaticulae/sdatum"
+Repository = "https://github.com/anaticulae/sdatum"
 
 [tool.semantic_release]
 version_toml = [
@@ -69,8 +69,8 @@ where = [
     ".",
 ]
 include = [
-    "sdata",
-    "sdata.dicts",
+    "sdatum",
+    "sdatum.dicts",
 ]
 exclude = [
     "tests*",

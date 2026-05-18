@@ -12,9 +12,9 @@ import re
 
 import utilo
 
-import sdata
+import sdatum
 
-SDATA = os.path.join(sdata.ROOT, 'sdata/dicts')
+SDATA = os.path.join(sdatum.ROOT, 'sdatum/dicts')
 FIRSTNAME = os.path.join(SDATA, 'firstname.dict')
 LASTNAME = os.path.join(SDATA, 'lastname.dict')
 

@@ -13,7 +13,7 @@ import os
 
 import utilo
 
-import sdata
+import sdatum
 
 MAXSIZE = 1024 * 1024
 
@@ -100,7 +100,7 @@ def groupby(name: str) -> dict:
 @functools.lru_cache
 def load_dict(name: str) -> set:
     name = name.lower()
-    path = os.path.join(sdata.ROOT, f'sdata/dicts/{name}.dict')
+    path = os.path.join(sdatum.ROOT, f'sdatum/dicts/{name}.dict')
     loaded = utilo.file_read(path)
     data = set(loaded.splitlines())
     return data

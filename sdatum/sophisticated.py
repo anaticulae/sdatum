@@ -24,8 +24,8 @@ import functools
 
 import utilo
 
-import sdata
-import sdata.check
+import sdatum
+import sdatum.check
 
 MAXSIZE = 1024 * 1024
 
@@ -89,12 +89,12 @@ def rate_city(name: str) -> float:
 
 
 def rateme(value: str, varnames: str, nmax: int = 1, cutoff: float = 0.85):
-    value = sdata.check.normalize(value, umlaute=True)
+    value = sdatum.check.normalize(value, umlaute=True)
     value = utilo.normalize_whitespaces(value)
     value = value.replace('’', '')
     # fast match first
     for varname in [varnames] if isinstance(varnames, str) else varnames:
-        method = getattr(sdata, f'is{varname}')
+        method = getattr(sdatum, f'is{varname}')
         rate = method(value)
         if not rate:
             continue
@@ -107,7 +107,7 @@ def rateme(value: str, varnames: str, nmax: int = 1, cutoff: float = 0.85):
             rate = utilo.roundme(rate)
             return rate
         return 0.0
-    possibilities = sdata.check.grouped(varnames, len(value))
+    possibilities = sdatum.check.grouped(varnames, len(value))
     matched = difflib.get_close_matches(
         value,
         possibilities=possibilities,
