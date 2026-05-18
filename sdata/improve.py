@@ -10,7 +10,7 @@
 import os
 import re
 
-import utila
+import utilo
 
 import sdata
 
@@ -22,7 +22,7 @@ LASTNAME = os.path.join(SDATA, 'lastname.dict')
 def improve(path, unique=None):
     if not unique:
         unique = {}
-    loaded = utila.file_read(path).splitlines()
+    loaded = utilo.file_read(path).splitlines()
     # remove newlines, make unique
     loaded = {item for item in loaded if item.strip()}
     # split multiple names
@@ -32,7 +32,7 @@ def improve(path, unique=None):
     loaded = {item for item in loaded if not invalid(item)}
     # remove duplicates
     loaded = {item for item in loaded if item not in unique}
-    result = utila.NEWLINE.join(sorted(loaded))
+    result = utilo.NEWLINE.join(sorted(loaded))
     return result
 
 
@@ -58,9 +58,9 @@ def invalid(name) -> bool:
 if __name__ == "__main__":
     print('firstname', flush=True)
     FIRST = improve(FIRSTNAME)
-    utila.file_replace(FIRSTNAME, FIRST)
-    UNIQUE = set(utila.file_read(FIRSTNAME).splitlines())
+    utilo.file_replace(FIRSTNAME, FIRST)
+    UNIQUE = set(utilo.file_read(FIRSTNAME).splitlines())
     print('lastname', flush=True)
     LAST = improve(LASTNAME, unique=UNIQUE)
-    utila.file_replace(LASTNAME, LAST)
+    utilo.file_replace(LASTNAME, LAST)
     print('done', flush=True)

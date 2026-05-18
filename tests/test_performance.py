@@ -8,11 +8,11 @@
 # =============================================================================
 
 import pytest
-import utila
+import utilo
 
 import sdata
 
-NAMES = utila.splitlines("""
+NAMES = utilo.splitlines("""
 Bernard Putz
 Fernando Blümel
 Cathleen Kuhl
@@ -57,8 +57,8 @@ def scramble(text: str, failure: int = 1, seed: float = 0.5) -> str:
     >>> scramble('MAXIMUS HELMUTUS BONUS', failure=2)
     'MAUIMUB HELMXTUS SONUS'
     """
-    changes = utila.choose_random(
-        utila.ranged_list(len(text)),
+    changes = utilo.choose_random(
+        utilo.ranged_list(len(text)),
         count=failure * 2,
         seed=seed,
     )

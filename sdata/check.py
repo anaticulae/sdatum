@@ -11,7 +11,7 @@ import collections
 import functools
 import os
 
-import utila
+import utilo
 
 import sdata
 
@@ -101,7 +101,7 @@ def groupby(name: str) -> dict:
 def load_dict(name: str) -> set:
     name = name.lower()
     path = os.path.join(sdata.ROOT, f'sdata/dicts/{name}.dict')
-    loaded = utila.file_read(path)
+    loaded = utilo.file_read(path)
     data = set(loaded.splitlines())
     return data
 
@@ -119,7 +119,7 @@ def groupby_length(data: set) -> dict:
 
 @functools.lru_cache
 def normalize(name: str, umlaute: bool = False) -> str:
-    name = utila.normalize_whitespaces(name)
+    name = utilo.normalize_whitespaces(name)
     name = name.upper()
     name = name.replace('-', ' ')
     name = name.replace(' ZU ', ' ')

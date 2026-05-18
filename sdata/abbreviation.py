@@ -10,7 +10,7 @@
 import collections
 import functools
 
-import utila
+import utilo
 
 import sdata
 
@@ -34,8 +34,8 @@ def lookup(item):
 def loadit() -> dict:
     group = collections.defaultdict(list)
     for fname in 'abbrev abbrev_ger abbrev_more'.split():
-        path = utila.join(sdata.ROOT, f'sdata/dicts/{fname}.dict')
-        for line in utila.file_read(path).splitlines():
+        path = utilo.join(sdata.ROOT, f'sdata/dicts/{fname}.dict')
+        for line in utilo.file_read(path).splitlines():
             line = line.strip()
             if not line:
                 continue
@@ -49,7 +49,7 @@ def loadit() -> dict:
             group[abbrev].append(text)
     # avoid duplications
     result = {
-        key: [item for item in utila.make_unique(value) if item]
+        key: [item for item in utilo.make_unique(value) if item]
         for key, value in group.items()
     }
     return result

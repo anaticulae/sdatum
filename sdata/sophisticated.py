@@ -22,7 +22,7 @@ amout of length in database.
 import difflib
 import functools
 
-import utila
+import utilo
 
 import sdata
 import sdata.check
@@ -90,7 +90,7 @@ def rate_city(name: str) -> float:
 
 def rateme(value: str, varnames: str, nmax: int = 1, cutoff: float = 0.85):
     value = sdata.check.normalize(value, umlaute=True)
-    value = utila.normalize_whitespaces(value)
+    value = utilo.normalize_whitespaces(value)
     value = value.replace('’', '')
     # fast match first
     for varname in [varnames] if isinstance(varnames, str) else varnames:
@@ -104,7 +104,7 @@ def rateme(value: str, varnames: str, nmax: int = 1, cutoff: float = 0.85):
             rate = rateme(value, varname)
             if not rate:
                 continue
-            rate = utila.roundme(rate)
+            rate = utilo.roundme(rate)
             return rate
         return 0.0
     possibilities = sdata.check.grouped(varnames, len(value))
@@ -115,5 +115,5 @@ def rateme(value: str, varnames: str, nmax: int = 1, cutoff: float = 0.85):
         cutoff=cutoff,
     )
     rate = len(matched) / nmax
-    rate = utila.roundme(rate)
+    rate = utilo.roundme(rate)
     return rate
