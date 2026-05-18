@@ -1,164 +1,369 @@
-# Changelog
+# CHANGELOG
 
-Every noteable change is logged here.
+
+## v1.0.0 (2026-05-18)
+
+### Chores
+
+- **baw**: Remove default behavior
+  ([`f96fd3d`](https://github.com/anaticulae/sdatum/commit/f96fd3d8b6ed547231183343914503a98a36a27f))
+
+- **docker**: Add docker ignore
+  ([`b530386`](https://github.com/anaticulae/sdatum/commit/b530386bbf36191a94cb301a434ee63b6c4c7856))
+
+- **github**: Add .github
+  ([`ad57252`](https://github.com/anaticulae/sdatum/commit/ad57252d94708d62b36356aad841720d312c8611))
+
+- **Jenkins**: Upgrade pipeline
+  ([`8141c7b`](https://github.com/anaticulae/sdatum/commit/8141c7b3103e18be6298311223f0ab36eb67642b))
+
+- **Jenkinsfile**: Do not run in privileged mode
+  ([`1217552`](https://github.com/anaticulae/sdatum/commit/1217552ebee3321af8986d026cd42a23b096b216))
+
+- **project**: Rename project
+  ([`97cd1cc`](https://github.com/anaticulae/sdatum/commit/97cd1cc0a39ea8ea75017762a935c3efd384e0ba))
+
+- **project**: Use modern approach
+  ([`11fa674`](https://github.com/anaticulae/sdatum/commit/11fa6748a71ecf99f592cb12e76ce1c122ee1ad6))
+
+- **requirements**: Upgrade requirements.txt
+  ([`5bf8b05`](https://github.com/anaticulae/sdatum/commit/5bf8b05cb7c3ef95b476c3be95565b3654d72fa0))
+
+- **setup**: Use quick install
+  ([`989603b`](https://github.com/anaticulae/sdatum/commit/989603ba89c77b15bf72a36f9c82f8effd241704))
+
+### Code Style
+
+- **format**: Format code
+  ([`c30e27d`](https://github.com/anaticulae/sdatum/commit/c30e27d653a88e88b379631bb050d249cf3c988d))
+
+### Documentation
+
+- **copyright**: Happy New Year!
+  ([`00dc8e9`](https://github.com/anaticulae/sdatum/commit/00dc8e90eb316dae89d41095d1a64561372e3ce1))
+
 
 ## v0.7.4 (2022-09-26)
 
-### Chore
+### Chores
 
-* add Jenkinsfile (09c5e4fe0e30)
-* upgrade requirements.txt (6c4e26509bde)
+- **ci**: Add Jenkinsfile
+  ([`09c5e4f`](https://github.com/anaticulae/sdatum/commit/09c5e4fe0e30d72b4a782e5f25185043ca2197d4))
 
-## v0.7.3
+- **requirements**: Upgrade requirements.txt
+  ([`6c4e265`](https://github.com/anaticulae/sdatum/commit/6c4e26509bde9f36241d726eda8b410ccbc7e271))
 
-### Fix
+### Code Style
 
-* cleanup list (b5e9fad3375b)
+- **changelog**: Adjust to release tool
+  ([`5aace4e`](https://github.com/anaticulae/sdatum/commit/5aace4e2a38478208eb0450e707d866b28fe2a62))
 
-## v0.7.2
 
-### Fix
+## v0.7.3 (2022-07-15)
 
-* cleanup name list (d17e21a18d2f)
-* update table (45c998110ccc)
+### Bug Fixes
 
-## v0.7.1
+- **names**: Cleanup list
+  ([`b5e9fad`](https://github.com/anaticulae/sdatum/commit/b5e9fad3375b2fa301e95276011bfcafd1d0c69d))
 
-### Feature
 
-* add abbrev from bachelor037 (93e839f5d418)
-* improve abbreviations (cf0e0fcfe263)
-* connect more dict (c0c534289ee3)
-* add more dict (2bcb7a2f0764)
+## v0.7.2 (2022-07-08)
 
-## v0.7.0
+### Bug Fixes
 
-### Feature
+- **more**: Update table
+  ([`45c9981`](https://github.com/anaticulae/sdatum/commit/45c998110ccc3432bb509ce0cafc54c28b466fbf))
 
-* add german abbrev to abbrev lookup (b1ffb6c35092)
-* add german abbrev dict (8f44ca283825)
-* add English abbrev list (012d6df217bf)
-* extend abbreviation list (f2882e41bcda)
+- **names**: Cleanup name list
+  ([`d17e21a`](https://github.com/anaticulae/sdatum/commit/d17e21a18d2f9c08a96d347737d6fca2842bae84))
 
-### Fix
 
-* cleanup dictionary (6ee7d1b28d76)
+## v0.7.1 (2022-07-04)
 
-## v0.6.0
+### Chores
 
-### Feature
+- **requirements**: Upgrade requirements.txt
+  ([`76767a8`](https://github.com/anaticulae/sdatum/commit/76767a8b9259e150793a1bc119e19377398934e7))
 
-* add abbreviation dict (f1718a3aef96)
+### Features
 
-## v0.5.3
+- **abbrev**: Add more dict
+  ([`2bcb7a2`](https://github.com/anaticulae/sdatum/commit/2bcb7a2f0764d9d01f8d933b5c6917e35392b3ad))
 
-### Fix
+- **abbrev**: Connect more dict
+  ([`c0c5342`](https://github.com/anaticulae/sdatum/commit/c0c534289ee38d9435cd1fc9f4fc4839ad4ef920))
 
-* remove invalid names (d5760f53cc98)
+- **more**: Add abbrev from bachelor037
+  ([`93e839f`](https://github.com/anaticulae/sdatum/commit/93e839f5d4180de291f1b056f930b606c6f0a777))
 
-## v0.5.2
+- **more**: Improve abbreviations
+  ([`cf0e0fc`](https://github.com/anaticulae/sdatum/commit/cf0e0fcfe2638f91fca723632d09909f74f280fe))
 
-### Feature
 
-* add name lower limit (b3308bccfe84)
+## v0.7.0 (2022-07-02)
 
-### Fix
+### Bug Fixes
 
-* sort and unique (28e473d7f18f)
+- **ger**: Cleanup dictionary
+  ([`6ee7d1b`](https://github.com/anaticulae/sdatum/commit/6ee7d1b28d76441f37c26bccaae47c4e20d1cf46))
+
+### Features
+
+- **abbrev**: Add English abbrev list
+  ([`012d6df`](https://github.com/anaticulae/sdatum/commit/012d6df217bfaf1b993a3c0346cd7be71ecd860d))
+
+- **abbrev**: Add german abbrev dict
+  ([`8f44ca2`](https://github.com/anaticulae/sdatum/commit/8f44ca2838259913376c0eb13799049f0ecca8f9))
+
+- **abbrev**: Add german abbrev to abbrev lookup
+  ([`b1ffb6c`](https://github.com/anaticulae/sdatum/commit/b1ffb6c350921b4dcdd7bfbf1e2a3e92bb50e7f1))
+
+- **abbrev**: Extend abbreviation list
+  ([`f2882e4`](https://github.com/anaticulae/sdatum/commit/f2882e41bcda6eafd5fa7b8a2b0e561331f62fc8))
+
+
+## v0.6.0 (2022-06-30)
+
+### Chores
+
+- **requirements**: Upgrade requirements.txt
+  ([`39d723c`](https://github.com/anaticulae/sdatum/commit/39d723ce3bf51b70556f41d87b1f0b844236073e))
+
+### Code Style
+
+- **docs**: Adjust headline
+  ([`e8e9d79`](https://github.com/anaticulae/sdatum/commit/e8e9d795cd7ae99d279883e45d3b850cfafdf941))
+
+### Features
+
+- **abbr**: Add abbreviation dict
+  ([`f1718a3`](https://github.com/anaticulae/sdatum/commit/f1718a3aef96ec955b1bb75b703630b3ac628036))
+
+### Testing
+
+- **names**: Increase test coverage
+  ([`7bf917a`](https://github.com/anaticulae/sdatum/commit/7bf917a84206952626deddc32ea7aba53e7fb0ec))
+
+
+## v0.5.3 (2022-06-23)
+
+### Bug Fixes
+
+- **names**: Remove invalid names
+  ([`d5760f5`](https://github.com/anaticulae/sdatum/commit/d5760f53cc989a008b8aca0f2d6f03274e206898))
+
+### Chores
+
+- **requirements**: Upgrade requirements.txt
+  ([`50daba3`](https://github.com/anaticulae/sdatum/commit/50daba371fa05ed7dde81d474079e603432b74b1))
+
+
+## v0.5.2 (2022-02-03)
+
+### Bug Fixes
+
+- **data**: Sort and unique
+  ([`28e473d`](https://github.com/anaticulae/sdatum/commit/28e473d7f18fc97ba0cbb45ca7ca59f54486c1ec))
+
+### Chores
+
+- **requirements**: Upgrade requirements.txt
+  ([`da69880`](https://github.com/anaticulae/sdatum/commit/da69880f73da0def80b17ce52737e2aac1351db0))
 
 ### Documentation
 
-* adjust modules path (d936182f0666)
+- **fix**: Adjust modules path
+  ([`d936182`](https://github.com/anaticulae/sdatum/commit/d936182f066602dde3bb954bcb61fc6dcaa4e380))
 
-## v0.5.1
+### Features
 
-### Feature
+- **name**: Add name lower limit
+  ([`b3308bc`](https://github.com/anaticulae/sdatum/commit/b3308bccfe84239e126eacdf27dc7ce7dfc22880))
 
-* reduce failure rate (ff6562b1cdd1)
-* extend list (b9d5f6db1a31)
 
-### Fix
+## v0.5.1 (2022-01-14)
 
-* remove duplication (cbe4bc90e8f4)
+### Bug Fixes
 
-## v0.5.0
+- **institution**: Remove duplication
+  ([`cbe4bc9`](https://github.com/anaticulae/sdatum/commit/cbe4bc90e8f46e9829a0b0bdaf74368a72da2c42))
 
-### Feature
+### Features
 
-* normalize input to improve detection (0ae3d6b68330)
-* split name by space (8b1b467da506)
-* split double names (5ebb3b871f2e)
-* normalize white spaces (3ea90bf2ce18)
+- **institution**: Extend list
+  ([`b9d5f6d`](https://github.com/anaticulae/sdatum/commit/b9d5f6db1a31fcea0325a189857053cc16437c1a))
 
-### Fix
+- **institution**: Reduce failure rate
+  ([`ff6562b`](https://github.com/anaticulae/sdatum/commit/ff6562b1cdd1991ae0b02dbe4fede1e7fd4f0a6e))
 
-* fix manifest path (126fe9e8414e)
-* cleanup names (4f01ac4a7165)
-* remove invalid first names (77914dc9c66e)
+
+## v0.5.0 (2022-01-14)
+
+### Bug Fixes
+
+- **firstname**: Remove invalid first names
+  ([`77914dc`](https://github.com/anaticulae/sdatum/commit/77914dc9c66e2f65371f84c6eb306739e452b29b))
+
+- **names**: Cleanup names
+  ([`4f01ac4`](https://github.com/anaticulae/sdatum/commit/4f01ac4a7165c0276ac2dcc5dbd6032bf73d38f6))
+
+- **setup**: Fix manifest path
+  ([`126fe9e`](https://github.com/anaticulae/sdatum/commit/126fe9e8414e21a3cf98bba04720b0a3125f5b38))
+
+### Chores
+
+- **config**: Move project config
+  ([`0d51e78`](https://github.com/anaticulae/sdatum/commit/0d51e7800f3438ff2763deb5cd0cacd94c3f315f))
+
+- **requirements**: Upgrade requirements.txt
+  ([`1c7418f`](https://github.com/anaticulae/sdatum/commit/1c7418f094bcbce8540dfd1a80acf0c8ae9dbbae))
 
 ### Documentation
 
-* Happy New Year! (8fba847e58e5)
+- **copyright**: Happy New Year!
+  ([`8fba847`](https://github.com/anaticulae/sdatum/commit/8fba847e58e586c32b36e83ade469d945d5ba783))
 
-## v0.4.1
+### Features
 
-### Feature
+- **check**: Normalize white spaces
+  ([`3ea90bf`](https://github.com/anaticulae/sdatum/commit/3ea90bf2ce183ee01cebbcfcfcfbfda6da04d77f))
 
-* reduces import time (7c464e66d2f9)
+- **check**: Split double names
+  ([`5ebb3b8`](https://github.com/anaticulae/sdatum/commit/5ebb3b871f2e25a53391cc88aa49b16d0b74b87c))
 
-## v0.4.0
+- **sophisticated**: Normalize input to improve detection
+  ([`0ae3d6b`](https://github.com/anaticulae/sdatum/commit/0ae3d6b6833077dff81fdb546bceded1cc4e1197))
 
-### Feature
+- **sophisticated**: Split name by space
+  ([`8b1b467`](https://github.com/anaticulae/sdatum/commit/8b1b467da506e0face507ee8ca3dfdd330cf88e2))
 
-* use cache to reduce execution time (8688168266f1)
+### Testing
 
-### Fix
+- **names**: Run with some names
+  ([`a59e5b0`](https://github.com/anaticulae/sdatum/commit/a59e5b02c8b7fd7b2cd42d5d76c03d85319b9e01))
 
-* do not fail on non existing length (8a1d8996c88f)
-* improve name list (6ca4b4f11570)
 
-## v0.3.1
+## v0.4.1 (2021-10-25)
 
-### Fix
+### Chores
 
-* remove nonsense names (3e0d14e3222f)
+- **requirements**: Upgrade requirements.txt
+  ([`37bc172`](https://github.com/anaticulae/sdatum/commit/37bc172d1257ad49d1765fa327b9ce6a0e656f33))
 
-## v0.3.0
+### Features
 
-### Feature
+- **check**: Reduces import time
+  ([`7c464e6`](https://github.com/anaticulae/sdatum/commit/7c464e66d2f9a1c7fb91e2ef88ff906710d35f89))
 
-* add more rating function (59aafda03b47)
-* group data by length to reduce runtime (21c87fcaf0cd)
-* add sophisticated name rating (0b1e79088188)
 
-### Fix
+## v0.4.0 (2021-08-02)
 
-* sort and make unique (a4ee7ad537a2)
+### Bug Fixes
 
-## v0.2.0
+- **names**: Improve name list
+  ([`6ca4b4f`](https://github.com/anaticulae/sdatum/commit/6ca4b4f11570c2e7ffa9431707fcc4ddbfddbbac))
 
-### Feature
+- **sophisticated**: Do not fail on non existing length
+  ([`8a1d899`](https://github.com/anaticulae/sdatum/commit/8a1d8996c88f05c0826d160f33dab6e380c16c19))
 
-* add list of publisher (3c53882dfafc)
-* add city list (431d2f2bfb4a)
+### Features
 
-### Fix
+- **cache**: Use cache to reduce execution time
+  ([`8688168`](https://github.com/anaticulae/sdatum/commit/8688168266f129d78bfe96cb2cfd4e22365be4eb))
 
-* normalize white spaces (ecf2b2cfcdb9)
 
-## v0.1.1
+## v0.3.1 (2021-07-08)
 
-### Fix
+### Bug Fixes
 
-* add missing resource delivery flag (7187dbf9ca4b)
+- **first**: Remove nonsense names
+  ([`3e0d14e`](https://github.com/anaticulae/sdatum/commit/3e0d14e3222fadd357198d0b9dbee4f86f6e013e))
 
-## v0.1.0
 
-### Feature
+## v0.3.0 (2021-07-08)
 
-* add method to verify names (7f4ea2c7c71d)
-* add first and last name dict (390b692ce88d)
-* add names improver (75801cbcb735)
-* add institution dict (03c91a3dfaaf)
+### Bug Fixes
 
-## v0.0.0 Initial release
+- **publication**: Sort and make unique
+  ([`a4ee7ad`](https://github.com/anaticulae/sdatum/commit/a4ee7ad537a28dc6a217f3cdee255bfd6cc3eb05))
+
+### Features
+
+- **name**: Add sophisticated name rating
+  ([`0b1e790`](https://github.com/anaticulae/sdatum/commit/0b1e7908818894b3e33e28d3b63f1d262be4fb9b))
+
+- **soph**: Add more rating function
+  ([`59aafda`](https://github.com/anaticulae/sdatum/commit/59aafda03b47a74e98b3addc05cbf8a3f04d3116))
+
+- **soph**: Group data by length to reduce runtime
+  ([`21c87fc`](https://github.com/anaticulae/sdatum/commit/21c87fcaf0cd0e22a1e2350d386f16371b6ec2c4))
+
+### Refactoring
+
+- **check**: Simplify accessing global dicts
+  ([`3f308c3`](https://github.com/anaticulae/sdatum/commit/3f308c36ec62944f688f388dbd54d4031610eef5))
+
+- **rename**: Clarify naming, move resources
+  ([`9b031ca`](https://github.com/anaticulae/sdatum/commit/9b031caea0200343af864a4cc3b4f8bed06fa68f))
+
+- **soph**: Simplify code
+  ([`e7cf232`](https://github.com/anaticulae/sdatum/commit/e7cf232217f28b05b3a4b9a23b1155e1dadaac72))
+
+
+## v0.2.0 (2021-06-30)
+
+### Bug Fixes
+
+- **normalize**: Normalize white spaces
+  ([`ecf2b2c`](https://github.com/anaticulae/sdatum/commit/ecf2b2cfcdb9ecd4f4bca029f59928507fb8d7d0))
+
+### Features
+
+- **data**: Add city list
+  ([`431d2f2`](https://github.com/anaticulae/sdatum/commit/431d2f2bfb4a9c6be0d7205bb71bd9738e50ca69))
+
+- **data**: Add list of publisher
+  ([`3c53882`](https://github.com/anaticulae/sdatum/commit/3c53882dfafc20234880b5dbc91ac6c6ed915465))
+
+
+## v0.1.1 (2021-06-30)
+
+### Bug Fixes
+
+- **setup**: Add missing resource delivery flag
+  ([`7187dbf`](https://github.com/anaticulae/sdatum/commit/7187dbf9ca4b73d1624c597cc782f0767c5e68d7))
+
+
+## v0.1.0 (2021-06-30)
+
+### Chores
+
+- **requirements**: Add utila package
+  ([`de51471`](https://github.com/anaticulae/sdatum/commit/de51471dd33c9a58be3e4d0176ff8f7e08531146))
+
+- **resources**: Deliver dicts
+  ([`35c6fac`](https://github.com/anaticulae/sdatum/commit/35c6fac7bf0783f8ea5bb1d3386b7b106fa9f758))
+
+### Code Style
+
+- **format**: Format docs
+  ([`1d8c275`](https://github.com/anaticulae/sdatum/commit/1d8c275f935f5a02195bc575082ea1942aafc8fc))
+
+### Features
+
+- **check**: Add method to verify names
+  ([`7f4ea2c`](https://github.com/anaticulae/sdatum/commit/7f4ea2c7c71d8126ce3ed3dc8ecd12d02bbcd014))
+
+- **improve**: Add names improver
+  ([`75801cb`](https://github.com/anaticulae/sdatum/commit/75801cbcb735988e0c793c15b399ea1df78c3cd6))
+
+- **institution**: Add institution dict
+  ([`03c91a3`](https://github.com/anaticulae/sdatum/commit/03c91a3dfaaf1200bc4f0d9cbbdf3c6fe8fc4cb8))
+
+- **names**: Add first and last name dict
+  ([`390b692`](https://github.com/anaticulae/sdatum/commit/390b692ce88d0883e5dfb2e5e6670866c92192ca))
+
+
+## v0.0.0 (2021-06-30)
+
+- Initial Release
