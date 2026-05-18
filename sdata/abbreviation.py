@@ -49,7 +49,7 @@ def loadit() -> dict:
             group[abbrev].append(text)
     # avoid duplications
     result = {
-        key: [item for item in utila.make_unique(value) if item
-             ] for key, value in group.items()
+        key: [item for item in utila.make_unique(value) if item]
+        for key, value in group.items()
     }
     return result
