@@ -13,6 +13,7 @@ import re
 import utilo
 
 import sdatum
+import sdatum.check
 
 SDATA = os.path.join(sdatum.ROOT, 'sdatum/dicts')
 FIRSTNAME = os.path.join(SDATA, 'firstname.dict')
@@ -58,6 +59,7 @@ def invalid(name) -> bool:
 
 if __name__ == "__main__":
     STOP = set(utilo.file_read(STOPWORDS).splitlines())
+    STOP = STOP | {sdatum.check.normalize(item, umlaute=True) for item in STOP}
     print('firstname', flush=True)
     FIRST = improve(FIRSTNAME, unique=STOP)
     utilo.file_replace(FIRSTNAME, FIRST)
