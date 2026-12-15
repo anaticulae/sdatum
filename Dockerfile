@@ -11,7 +11,7 @@ FROM ghcr.io/anaticulae/baw:v1.91.1
 
 WORKDIR /var/install
 
-COPY pyproject.toml .
+COPY pyproject.toml README LICENSE .
 
 RUN pip install .[dev]
 RUN pip install .
