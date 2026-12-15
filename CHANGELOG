@@ -1,6 +1,26 @@
 # CHANGELOG
 
 
+## v1.1.1 (2026-12-15)
+
+### Chores
+
+- **github**: Add missing release token
+  ([`cb4dddf`](https://github.com/anaticulae/sdatum/commit/cb4dddfd67c495e51e959c00be8fee25b7c57dc5))
+
+- **github**: Upgrade workflows
+  ([`4abc9d7`](https://github.com/anaticulae/sdatum/commit/4abc9d76986f807b20229056d40e954a73d0e9ce))
+
+- **github**: Use improved release action
+  ([`538e4cf`](https://github.com/anaticulae/sdatum/commit/538e4cf02a55ec75fe5f45ac336d276dc732f20e))
+
+- **github**: Used improved docker workflow
+  ([`0830016`](https://github.com/anaticulae/sdatum/commit/08300165b0a59043c8dafd857bcdb88d2aa3cb70))
+
+- **make**: Do not release twice
+  ([`bff9fbc`](https://github.com/anaticulae/sdatum/commit/bff9fbc24f59dc9765c34b9fbff5d1fa7b219b01))
+
+
 ## v1.1.0 (2026-12-15)
 
 ### Bug Fixes
