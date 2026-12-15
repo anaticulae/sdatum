@@ -23,6 +23,8 @@ def isname(name: str) -> bool:
     """\
     >>> isname('Thomas Müller')
     True
+    >>> isname('für')
+    False
     """
     name = name.replace('-', ' ')
     names = name.split()
@@ -34,6 +36,8 @@ def isfirstname(name: str) -> bool:
     """\
     >>> isfirstname('Konrad')
     True
+    >>> isfirstname('für')
+    False
     """
     return inglobal(name, 'firstname')
 
@@ -43,6 +47,8 @@ def islastname(name: str) -> bool:
     """\
     >>> islastname('Hudson')
     True
+    >>> islastname('für')
+    False
     """
     return inglobal(name, 'lastname')
 
