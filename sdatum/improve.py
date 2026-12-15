@@ -17,6 +17,7 @@ import sdatum
 SDATA = os.path.join(sdatum.ROOT, 'sdatum/dicts')
 FIRSTNAME = os.path.join(SDATA, 'firstname.dict')
 LASTNAME = os.path.join(SDATA, 'lastname.dict')
+STOPWORDS = os.path.join(SDATA, 'stopwords.dict')
 
 
 def improve(path, unique=None):
@@ -56,11 +57,12 @@ def invalid(name) -> bool:
 
 
 if __name__ == "__main__":
+    STOP = set(utilo.file_read(STOPWORDS).splitlines())
     print('firstname', flush=True)
-    FIRST = improve(FIRSTNAME)
+    FIRST = improve(FIRSTNAME, unique=STOP)
     utilo.file_replace(FIRSTNAME, FIRST)
     UNIQUE = set(utilo.file_read(FIRSTNAME).splitlines())
     print('lastname', flush=True)
-    LAST = improve(LASTNAME, unique=UNIQUE)
+    LAST = improve(LASTNAME, unique=UNIQUE | STOP)
     utilo.file_replace(LASTNAME, LAST)
     print('done', flush=True)
