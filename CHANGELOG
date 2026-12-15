@@ -1,6 +1,57 @@
 # CHANGELOG
 
 
+## v1.1.0 (2026-12-15)
+
+### Bug Fixes
+
+- **names**: Improve dicts
+  ([`8f241f4`](https://github.com/anaticulae/sdatum/commit/8f241f4bd785dca11af7e2fef6554a1701d9eaf1))
+
+### Chores
+
+- **docker**: Adjust workspace
+  ([`1159402`](https://github.com/anaticulae/sdatum/commit/1159402c1456fb7252c0d9e51221f1c5fc2185cb))
+
+- **docker**: Improve docker ignore
+  ([`3a9bc68`](https://github.com/anaticulae/sdatum/commit/3a9bc6844d22b8c19fb25d8be6708b4c87629a16))
+
+- **docker**: Upgrade docker base images
+  ([`e5c25b1`](https://github.com/anaticulae/sdatum/commit/e5c25b1aeea4121b27978494cdbc5e4353c93db8))
+
+- **pyproject**: Add test framework
+  ([`b3c0cc7`](https://github.com/anaticulae/sdatum/commit/b3c0cc7b55fd849be18e0b00a4fd859ed6a3e35c))
+
+- **pyproject**: Release on every commit
+  ([`723f596`](https://github.com/anaticulae/sdatum/commit/723f5960d30b848a4a9684741f1bdf0d752b21e6))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`34e4d58`](https://github.com/anaticulae/sdatum/commit/34e4d581790d5781f15dbf30a21b709bddba1453))
+
+### Code Style
+
+- **make**: Format file
+  ([`c3b8a75`](https://github.com/anaticulae/sdatum/commit/c3b8a75c9a2ef26369b3b627e964f17b902d8b12))
+
+- **make**: Format file
+  ([`084d22e`](https://github.com/anaticulae/sdatum/commit/084d22ea8c293dce1a8fae4feb5b8175c7ab16d2))
+
+### Documentation
+
+- **license**: Add missing file
+  ([`1da9186`](https://github.com/anaticulae/sdatum/commit/1da9186c5feef7a091373419a71479baaec1eb7d))
+
+### Features
+
+- **stopwords**: Add german stopwords
+  ([`d41923a`](https://github.com/anaticulae/sdatum/commit/d41923a11f70ce883668cd67b02866676b2a3ae3))
+
+### Testing
+
+- **check**: Ensure that stop words are not names
+  ([`246e764`](https://github.com/anaticulae/sdatum/commit/246e7648102a09747442d1615461da79d643df62))
+
+
 ## v1.0.0 (2026-05-18)
 
 ### Chores
