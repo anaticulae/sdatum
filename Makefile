@@ -29,6 +29,8 @@ docker-lint: docker-build
 	docker run -v $(CURDIR):/workspace $(IMAGE_NAME) "baw lint all"
 
 docker-release: docker-build
-	docker run -v $(CURDIR):/workspace\
-			-e GH_TOKEN=$(GH_TOKEN) $(IMAGE_NAME) \
-			"baw release --no_test --no_linter"
+	docker run \
+		-v $(CURDIR):/workspace \
+		-e GH_TOKEN \
+		$(IMAGE_NAME) \
+		"baw release --no_test --no_linter"
